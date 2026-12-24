@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import "./auth.css";
 import { CartProvider } from "@/components/cart-provider";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
 

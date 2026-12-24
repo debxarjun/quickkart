@@ -8,6 +8,7 @@ import { Icon } from "@/components/icon";
 export function SiteHeader() {
   const { itemCount } = useCart();
   const pathname = usePathname();
+  if (pathname === "/login" || pathname.startsWith("/auth/")) return null;
   return (
     <header className="site-header">
       <div className="header-inner">
@@ -24,5 +25,7 @@ export function SiteHeader() {
 }
 
 export function SiteFooter() {
+  const pathname = usePathname();
+  if (pathname === "/login" || pathname.startsWith("/auth/")) return null;
   return <footer className="site-footer"><div className="footer-inner"><Link href="/" className="brand footer-brand"><span className="brand-mark">q<span>.</span></span><span>quickkart</span></Link><span>Good groceries, right on time.</span><span>© {new Date().getFullYear()} QuickKart</span></div></footer>;
 }
