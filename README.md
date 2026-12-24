@@ -13,7 +13,7 @@ The supplied workspace had no application source, package manifest, or Supabase 
 - Address add/edit/delete/default selection and one-click GPS lookup with reverse geocoding. GPS returns a coordinate and approximate nearby address; it cannot promise an exact house number.
 - COD checkout that reserves stock and writes the order plus item snapshots in one database transaction.
 - Razorpay order creation, server signature and amount verification, idempotent payment updates, and a signed webhook route.
-- Expiry for unpaid UPI reservations: the database releases stock during new checkouts and signed webhook reconciliation, with a protected five-minute Vercel Schedule for background cleanup.
+- Expiry for unpaid UPI reservations: the database releases stock during new checkouts and signed webhook reconciliation, with a protected 15-minute Vercel Schedule for background cleanup.
 - Persistent order confirmation, status timeline, order history, cancellation before dispatch, and Supabase Realtime updates.
 - Admin dashboard, order status management, product/inventory management, low-stock reporting, and staff assignment.
 - Delivery dashboard restricted to assigned orders. The database limits delivery accounts to two slots.
