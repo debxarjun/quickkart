@@ -11,11 +11,9 @@ export async function GET(request: Request) {
   const lat = Number(url.searchParams.get("lat"));
   const lon = Number(url.searchParams.get("lon"));
   if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return NextResponse.json({ error: "Map coordinates are invalid." }, { status: 400 });
-  const contact = process.env.GEOCODING_CONTACT;
-  if (!contact) return NextResponse.json({ error: "Reverse geocoding needs a contact email in GEOCODING_CONTACT. You can still enter the address manually." }, { status: 503 });
   try {
     const response = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${encodeURIComponent(lat)}&lon=${encodeURIComponent(lon)}&zoom=18&addressdetails=1`, {
-      headers: { "User-Agent": `QuickKart/1.0 (${contact})`, "Accept-Language": "en" }, cache: "no-store", signal: AbortSignal.timeout(8000),
+      headers: { "User-Agent": "QuickKart/1.1 (+https://quickkart-pink.vercel.app)", "Accept-Language": "en" }, cache: "no-store", signal: AbortSignal.timeout(8000),
     });
     if (!response.ok) throw new Error("Map provider unavailable.");
     const result = await response.json() as { address?: Record<string, string | undefined> };
