@@ -1,0 +1,9 @@
+{
+  "schedules": {
+    "quickkart-expire-unpaid-checkouts": {
+      "schedule": "*/5 * * * *",
+      "path": "/api/cron/expire-orders",
+      "requestMethod": "POST"
+    }
+  }
+}

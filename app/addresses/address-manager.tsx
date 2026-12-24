@@ -1,0 +1,96 @@
+"use client";
+
+import { useState } from "react";
+import { createClient } from "@/lib/supabase/browser";
+import { errorMessage } from "@/lib/format";
+import type { Address } from "@/lib/types";
+
+type AddressForm = { id: string; label: "Home" | "Work" | "Other"; address_line: string; landmark: string; city: string; state: string; pincode: string; latitude: string; longitude: string; is_default: boolean };
+const emptyForm: AddressForm = { id: "", label: "Home", address_line: "", landmark: "", city: "", state: "", pincode: "", latitude: "", longitude: "", is_default: false };
+
+function fromAddress(address: Address): AddressForm {
+  return { id: address.id, label: address.label, address_line: address.address_line, landmark: address.landmark ?? "", city: address.city, state: address.state, pincode: address.pincode, latitude: address.latitude === null ? "" : String(address.latitude), longitude: address.longitude === null ? "" : String(address.longitude), is_default: address.is_default };
+}
+
+export function AddressManager({ initialAddresses }: { initialAddresses: Address[] }) {
+  const [addresses, setAddresses] = useState(initialAddresses);
+  const [form, setForm] = useState<AddressForm | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [locating, setLocating] = useState(false);
+  const [message, setMessage] = useState("");
+  const [tone, setTone] = useState<"error" | "success" | "info">("error");
+
+  const load = async () => {
+    const supabase = createClient();
+    const { data } = await supabase.from("addresses").select("*").order("is_default", { ascending: false }).order("created_at", { ascending: false });
+    setAddresses((data as Address[] | null) ?? []);
+  };
+
+  const save = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    if (!form) return;
+    setMessage("");
+    if (!form.address_line.trim() || !form.city.trim() || !form.state.trim() || !/^\d{6}$/.test(form.pincode.trim())) {
+      setMessage("Add the street, city, state, and a valid 6-digit PIN code."); setTone("error"); return;
+    }
+    setBusy(true);
+    try {
+      const supabase = createClient();
+      const { data: { user } } = await supabase.auth.getUser();
+      if (!user) throw new Error("Please sign in again to save your address.");
+      const values = { user_id: user.id, label: form.label, address_line: form.address_line.trim(), landmark: form.landmark.trim() || null, city: form.city.trim(), state: form.state.trim(), pincode: form.pincode.trim(), latitude: form.latitude ? Number(form.latitude) : null, longitude: form.longitude ? Number(form.longitude) : null, is_default: false };
+      const query = form.id ? supabase.from("addresses").update(values).eq("id", form.id).eq("user_id", user.id).select("id").single() : supabase.from("addresses").insert(values).select("id").single();
+      const { data, error } = await query;
+      if (error || !data) throw error ?? new Error("Address wasn’t saved.");
+      if (form.is_default) {
+        const { error: defaultError } = await supabase.rpc("quickkart_set_default_address", { p_address_id: data.id });
+        if (defaultError) throw defaultError;
+      }
+      await load(); setForm(null); setTone("success"); setMessage("Address saved.");
+    } catch (error) { setTone("error"); setMessage(errorMessage(error, "We couldn’t save this address.")); }
+    finally { setBusy(false); }
+  };
+
+  const setDefault = async (id: string) => {
+    setBusy(true); setMessage("");
+    const { error } = await createClient().rpc("quickkart_set_default_address", { p_address_id: id });
+    if (error) { setTone("error"); setMessage(error.message); }
+    else { await load(); setTone("success"); setMessage("Default delivery address updated."); }
+    setBusy(false);
+  };
+
+  const remove = async (address: Address) => {
+    setBusy(true); setMessage("");
+    const { error } = await createClient().from("addresses").delete().eq("id", address.id);
+    if (error) { setTone("error"); setMessage(error.message); }
+    else { await load(); if (form?.id === address.id) setForm(null); setTone("success"); setMessage("Address removed."); }
+    setBusy(false);
+  };
+
+  const detectLocation = () => {
+    setMessage("");
+    if (!navigator.geolocation) { setTone("error"); setMessage("This browser doesn’t support location lookup. You can enter the address manually."); return; }
+    setLocating(true);
+    navigator.geolocation.getCurrentPosition(async ({ coords }) => {
+      try {
+        const response = await fetch(`/api/geocode/reverse?lat=${encodeURIComponent(coords.latitude)}&lon=${encodeURIComponent(coords.longitude)}`);
+        const result = await response.json() as { address?: Partial<AddressForm>; error?: string };
+        if (!response.ok || !result.address) throw new Error(result.error ?? "Nearby address details couldn’t be found.");
+        setForm((current) => ({ ...(current ?? emptyForm), ...result.address, latitude: String(coords.latitude), longitude: String(coords.longitude) }));
+        setTone("info"); setMessage("Nearby map details added. Please check the street and enter your house number or apartment yourself.");
+      } catch (error) { setTone("error"); setMessage(errorMessage(error)); }
+      finally { setLocating(false); }
+    }, (error) => { setTone("error"); setMessage(error.code === error.PERMISSION_DENIED ? "Location access was declined. Enter your address manually." : "We couldn’t get your current location. Try again or enter it manually."); setLocating(false); }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+  };
+
+  return <div>
+    {message && <p className={`notice ${tone}`} role="status">{message}</p>}
+    {form && <section className="form-card" style={{ marginBottom: 18 }}><div className="page-title-row" style={{ alignItems: "center", marginBottom: 15 }}><div><h2 style={{ margin: 0, fontSize: 18 }}>{form.id ? "Edit address" : "Add an address"}</h2><p>Use an address where you can receive your order.</p></div><button type="button" className="gps-button" onClick={detectLocation} disabled={locating}>{locating ? "Finding nearby details…" : "⌖ Use my current location"}</button></div>
+      <form onSubmit={(event) => void save(event)}><div className="form-grid"><div className="field"><label htmlFor="address-label">Save as</label><select id="address-label" value={form.label} onChange={(event) => setForm({ ...form, label: event.target.value as AddressForm["label"] })}><option>Home</option><option>Work</option><option>Other</option></select></div><div className="field"><label htmlFor="address-pincode">PIN code</label><input id="address-pincode" value={form.pincode} onChange={(event) => setForm({ ...form, pincode: event.target.value })} inputMode="numeric" maxLength={6} required placeholder="6 digits" /></div><div className="field full"><label htmlFor="address-line">House / apartment and street</label><input id="address-line" value={form.address_line} onChange={(event) => setForm({ ...form, address_line: event.target.value })} required placeholder="Enter your house number and street" /></div><div className="field"><label htmlFor="address-landmark">Landmark (optional)</label><input id="address-landmark" value={form.landmark} onChange={(event) => setForm({ ...form, landmark: event.target.value })} placeholder="Near a familiar place" /></div><div className="field"><label htmlFor="address-city">City</label><input id="address-city" value={form.city} onChange={(event) => setForm({ ...form, city: event.target.value })} required /></div><div className="field"><label htmlFor="address-state">State</label><input id="address-state" value={form.state} onChange={(event) => setForm({ ...form, state: event.target.value })} required /></div><label className="field" style={{ display: "flex", alignItems: "center", gridTemplateColumns: "none", flexDirection: "row", gap: 8, alignSelf: "end", paddingBottom: 12, fontSize: 11 }}><input type="checkbox" checked={form.is_default} onChange={(event) => setForm({ ...form, is_default: event.target.checked })} /> Make this my default address</label></div><div className="form-actions"><button type="button" className="button button-outline" onClick={() => setForm(null)} disabled={busy}>Cancel</button><button className="button button-primary" disabled={busy}>{busy ? "Saving…" : "Save address"}</button></div></form></section>}
+    <div className="card-grid">{addresses.map((address) => <article className={`address-card ${address.is_default ? "is-default" : ""}`} key={address.id}><h3>⌖ {address.label}{address.is_default && <span className="default-pill">DEFAULT</span>}</h3><p>{address.address_line}{address.landmark ? ` · ${address.landmark}` : ""}<br />{address.city}, {address.state} {address.pincode}</p>{address.latitude !== null && <p style={{ marginTop: 6, fontSize: 9 }}>Map coordinates saved</p>}<div className="address-actions"><button className="text-button" disabled={busy} onClick={() => setForm(fromAddress(address))}>Edit</button>{!address.is_default && <button className="text-button" disabled={busy} onClick={() => void setDefault(address.id)}>Set default</button>}<button className="text-button danger" disabled={busy} onClick={() => void remove(address)}>Remove</button></div></article>)}
+      {!addresses.length && !form && <div className="empty-state" style={{ gridColumn: "1/-1", margin: 0 }}><span>⌖</span><h3>No saved addresses yet</h3><p>Add the place where you’d like your groceries delivered.</p><button className="button button-primary" onClick={() => setForm({ ...emptyForm })}>Add your first address</button></div>}
+      {addresses.length > 0 && !form && <button className="address-card" style={{ minHeight: 150, borderStyle: "dashed", color: "var(--green)", fontWeight: 700, fontSize: 12 }} onClick={() => setForm({ ...emptyForm })}>＋ Add another address</button>}
+    </div>
+    <p className="legal-note" style={{ marginTop: 18 }}>Location lookup returns nearby map details where available. It may not include your exact house or apartment number.</p>
+  </div>;
+}
