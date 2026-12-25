@@ -76,9 +76,29 @@ export function LoginForm() {
         if (error) throw error;
         if (data.session) {
           goToDestination();
+          return;
+        }
+
+        // Some Supabase configurations create the user without returning a
+        // session. With email confirmation disabled, signing in with the same
+        // credentials completes the intended create-and-enter flow.
+        const { error: signInError } = await supabase.auth.signInWithPassword({
+          email: email.trim(),
+          password,
+        });
+        if (!signInError) {
+          goToDestination();
+          return;
+        }
+
+        const signInMessage = signInError.message.toLowerCase();
+        setTone("error");
+        if (signInMessage.includes("email not confirmed")) {
+          setMessage("This account still requires email confirmation in Supabase. Please contact QuickKart support so we can finish setting up sign-in.");
+        } else if (signInMessage.includes("invalid login credentials")) {
+          setMessage("This email already has a QuickKart account. Sign in with that account or reset its password.");
         } else {
-          setTone("info");
-          setMessage("Your account was created. If email confirmation is enabled for this store, check your inbox to finish signing in.");
+          setMessage(errorMessage(signInError, "Your account was created, but automatic sign-in didn’t finish. Try signing in with the details you just used."));
         }
       } else {
         const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
@@ -165,3 +185,4 @@ export function LoginForm() {
     </div>
   </div>;
 }
+
