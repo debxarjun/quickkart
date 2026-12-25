@@ -38,7 +38,8 @@ export async function getCatalogProducts(includeInactive = false): Promise<Produ
     if (!includeInactive) query = query.eq("is_active", true);
     const { data, error } = await query;
     if (error) throw error;
-    return (data as Product[] | null) ?? demoProducts;
+    const rows = (data as (Omit<Product, "id"> & { id: string | number })[] | null) ?? [];
+    return rows.map((product) => ({ ...product, id: String(product.id) }));
   } catch {
     return demoProducts;
   }

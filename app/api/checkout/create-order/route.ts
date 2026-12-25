@@ -23,7 +23,7 @@ export async function POST(request: Request) {
     const entries = Object.entries(body.cart as Record<string, unknown>);
     if (!entries.length || entries.length > 80) return NextResponse.json({ error: "Your basket must contain between 1 and 80 products." }, { status: 400 });
     const items = entries.map(([productId, rawQuantity]) => ({ product_id: productId, quantity: Number(rawQuantity) }));
-    if (items.some((item) => !/^[\da-f]{8}-[\da-f-]{27}$/i.test(item.product_id) || !Number.isInteger(item.quantity) || item.quantity < 1 || item.quantity > 50)) return NextResponse.json({ error: "Your basket contains an invalid product quantity. Please refresh and try again." }, { status: 400 });
+    if (items.some((item) => !/^[1-9]\d{0,18}$/.test(item.product_id) || !Number.isInteger(item.quantity) || item.quantity < 1 || item.quantity > 50)) return NextResponse.json({ error: "Your basket contains an invalid product quantity. Please refresh and try again." }, { status: 400 });
     if (body.paymentMethod === "UPI" && (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET)) return NextResponse.json({ error: "Online payments are not configured yet. You can choose Cash on Delivery." }, { status: 503 });
 
     const { data, error } = await supabase.rpc("quickkart_create_order", {

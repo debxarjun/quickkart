@@ -14,8 +14,9 @@ export function OrderList({ orders, products }: { orders: { order: Order; items:
   const reorder = (items: OrderItem[]) => {
     let added = 0;
     for (const item of items) {
-      if (!item.product_id || !products.some((product) => product.id === item.product_id && product.stock_quantity > 0)) continue;
-      setQuantity(item.product_id, (cart[item.product_id] ?? 0) + item.quantity);
+      const productId = item.product_id == null ? "" : String(item.product_id);
+      if (!productId || !products.some((product) => product.id === productId && product.stock_quantity > 0)) continue;
+      setQuantity(productId, (cart[productId] ?? 0) + item.quantity);
       added += 1;
     }
     if (added) router.push("/cart");

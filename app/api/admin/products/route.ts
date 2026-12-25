@@ -37,7 +37,7 @@ export async function POST(request: Request) {
     const body = await request.json() as ProductInput;
     const { data, error } = await auth.supabase.from("products").insert({ ...normalize(body), is_active: body.is_active !== false }).select("*").single();
     if (error) throw error;
-    return NextResponse.json({ product: data }, { status: 201 });
+    return NextResponse.json({ product: { ...data, id: String(data.id) } }, { status: 201 });
   } catch (error) { return NextResponse.json({ error: error instanceof Error ? error.message : "Product couldn’t be saved." }, { status: 400 }); }
 }
 
@@ -49,7 +49,7 @@ export async function PATCH(request: Request) {
     if (typeof body.id !== "string") return NextResponse.json({ error: "Product ID is required." }, { status: 400 });
     const { data, error } = await auth.supabase.from("products").update({ ...normalize(body), is_active: body.is_active !== false }).eq("id", body.id).select("*").single();
     if (error) throw error;
-    return NextResponse.json({ product: data });
+    return NextResponse.json({ product: { ...data, id: String(data.id) } });
   } catch (error) { return NextResponse.json({ error: error instanceof Error ? error.message : "Product couldn’t be updated." }, { status: 400 }); }
 }
 

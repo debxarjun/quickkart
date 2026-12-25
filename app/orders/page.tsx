@@ -16,6 +16,10 @@ export default async function OrdersPage() {
   const orders = (rows as Order[] | null) ?? [];
   const { data: items } = orders.length ? await supabase.from("order_items").select("*").in("order_id", orders.map((order) => order.id)) : { data: [] };
   const byOrder = new Map<string, OrderItem[]>();
-  for (const item of (items as OrderItem[] | null) ?? []) byOrder.set(item.order_id, [...(byOrder.get(item.order_id) ?? []), item]);
+  type RawOrderItem = Omit<OrderItem, "product_id"> & { product_id: string | number | null };
+  for (const row of (items as RawOrderItem[] | null) ?? []) {
+    const item: OrderItem = { ...row, product_id: row.product_id == null ? null : String(row.product_id) };
+    byOrder.set(item.order_id, [...(byOrder.get(item.order_id) ?? []), item]);
+  }
   return <div className="page-shell"><div className="page-title-row"><div><span className="eyebrow">FROM OUR STORE TO YOUR DOOR</span><h1>My orders.</h1><p>Everything you’ve ordered, all in one place.</p></div></div><OrderList orders={orders.map((order) => ({ order, items: byOrder.get(order.id) ?? [] }))} products={products} /></div>;
 }

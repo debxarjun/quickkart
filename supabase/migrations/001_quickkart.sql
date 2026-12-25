@@ -1,194 +1,706 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éí×~tí:-jZ.¶›­–)Þ³RÒÒV–6´¶'C¢6–ævÆR×7F÷&R66†VÖÂG&ç67F–öæÂ6†V6¶÷WBÂ&öÆR6öçG&öÇ2ÂæB$Å2à¦7&VFRW‡FVç6–öâ–bæ÷BW†—7G2v7'—Fó°§&Wfö¶R7&VFRöâ66†VÖV&Æ–2g&öÒV&Æ–2ÂæöâÂWF†VçF–6FVC° ¦7&VFR6WVVæ6R–bæ÷BW†—7G2V&Æ–2çV–6¶¶'Eö÷&FW%öçVÖ&W%÷6W° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2ç&öf–ÆW2€¢–BWV–B&–Ö'’¶W’&VfW&Væ6W2WF‚çW6W'2†–B’öâFVÆWFR666FRÀ¢gVÆÅöæÖRFW‡Bæ÷BçVÆÂFVfVÇBrrÀ¢†öæRFW‡BÀ¢&öÆRFW‡Bæ÷BçVÆÂFVfVÇBv7W7FöÖW"r6†V6²‡&öÆR–â‚v7W7FöÖW"rÂvFÖ–ârÂvFVÆ—fW'’r’’À¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚’À¢WFFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2æFVÆ—fW'•÷6Æ÷G2€¢6Æ÷B6ÖÆÆ–çB&–Ö'’¶W’6†V6²‡6Æ÷B–âƒÂ"’’À¢W6W%ö–BWV–Bæ÷BçVÆÂVæ—VR&VfW&Væ6W2V&Æ–2ç&öf–ÆW2†–B’öâFVÆWFR666FRÀ¢76–væVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2ç&öGV7G2€¢–BWV–B&–Ö'’¶W’FVfVÇBvVå÷&æFöÕ÷WV–B‚’À¢æÖRFW‡Bæ÷BçVÆÂÀ¢FW67&—F–öâFW‡Bæ÷BçVÆÂFVfVÇBrrÀ¢6FVv÷'’FW‡Bæ÷BçVÆÂÀ¢Væ—BFW‡Bæ÷BçVÆÂÀ¢&–6RçVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²‡&–6RãÒ’À¢×'çVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²†×'ãÒ&–6R’À¢–ÖvU÷W&ÂFW‡BÀ¢VÖö¦’FW‡Bæ÷BçVÆÂFVfVÇB	ù¹"rÀ¢7Fö6µ÷VçF—G’–çFVvW"æ÷BçVÆÂFVfVÇB6†V6²‡7Fö6µ÷VçF—G’ãÒ’À¢Æ÷u÷7Fö6µ÷F‡&W6†öÆB–çFVvW"æ÷BçVÆÂFVfVÇBR6†V6²†Æ÷u÷7Fö6µ÷F‡&W6†öÆBãÒ’À¢—5ö7F—fR&ööÆVâæ÷BçVÆÂFVfVÇBG'VRÀ¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚’À¢WFFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFR–æFW‚–bæ÷BW†—7G2&öGV7G5ö7F—fUö6FVv÷'•ö–G‚öâV&Æ–2ç&öGV7G2†6FVv÷'’ÂæÖR’v†W&R—5ö7F—fS°¦7&VFR–æFW‚–bæ÷BW†—7G2&öGV7G5öÆ÷u÷7Fö6µö–G‚öâV&Æ–2ç&öGV7G2‡7Fö6µ÷VçF—G’’v†W&R—5ö7F—fS° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2æFG&W76W2€¢–BWV–B&–Ö'’¶W’FVfVÇBvVå÷&æFöÕ÷WV–B‚’À¢W6W%ö–BWV–Bæ÷BçVÆÂ&VfW&Væ6W2V&Æ–2ç&öf–ÆW2†–B’öâFVÆWFR666FRÀ¢Æ&VÂFW‡Bæ÷BçVÆÂ6†V6²†Æ&VÂ–â‚t†öÖRrÂuv÷&²rÂt÷F†W"r’’À¢FG&W75öÆ–æRFW‡Bæ÷BçVÆÂÀ¢ÆæFÖ&²FW‡BÀ¢6—G’FW‡Bæ÷BçVÆÂÀ¢7FFRFW‡Bæ÷BçVÆÂÀ¢–æ6öFRFW‡Bæ÷BçVÆÂÀ¢ÆF—GVFRF÷V&ÆR&V6—6–öâÀ¢Æöæv—GVFRF÷V&ÆR&V6—6–öâÀ¢—5öFVfVÇB&ööÆVâæ÷BçVÆÂFVfVÇBfÇ6RÀ¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚’À¢WFFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFR–æFW‚–bæ÷BW†—7G2FG&W76W5÷W6W%ö–G‚öâV&Æ–2æFG&W76W2‡W6W%ö–BÂ—5öFVfVÇBFW62Â7&VFVEöBFW62“°¦7&VFRVæ—VR–æFW‚–bæ÷BW†—7G2FG&W76W5ööæUöFVfVÇE÷W%÷W6W"öâV&Æ–2æFG&W76W2‡W6W%ö–B’v†W&R—5öFVfVÇC° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2ç7F÷&U÷6WGF–æw2€¢6–ævÆWFöâ&ööÆVâ&–Ö'’¶W’FVfVÇBG'VR6†V6²‡6–ævÆWFöâ’À¢7F÷&UöæÖRFW‡Bæ÷BçVÆÂFVfVÇBuV–6´¶'BrÀ¢7W'&Væ7’FW‡Bæ÷BçVÆÂFVfVÇBt”å"r6†V6²†7W'&Væ7’Òt”å"r’À¢FVÆ—fW'•öfVRçVÖW&–2ƒÃ"’æ÷BçVÆÂFVfVÇB#R6†V6²†FVÆ—fW'•öfVRãÒ’À¢g&VUöFVÆ—fW'•÷F‡&W6†öÆBçVÖW&–2ƒÃ"’æ÷BçVÆÂFVfVÇBC“’6†V6²†g&VUöFVÆ—fW'•÷F‡&W6†öÆBãÒ’À¢W7F–ÖFUöÖ–åöÖ–çWFW2–çFVvW"æ÷BçVÆÂFVfVÇB36†V6²†W7F–ÖFUöÖ–åöÖ–çWFW2â’À¢W7F–ÖFUöÖ…öÖ–çWFW2–çFVvW"æ÷BçVÆÂFVfVÇBCR6†V6²†W7F–ÖFUöÖ…öÖ–çWFW2ãÒW7F–ÖFUöÖ–åöÖ–çWFW2’À¢WFFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦–ç6W'B–çFòV&Æ–2ç7F÷&U÷6WGF–æw2‡6–ævÆWFöâ’fÇVW2‡G'VR’öâ6öæfÆ–7B‡6–ævÆWFöâ’Fòæ÷F†–æs° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2æ÷&FW'2€¢–BWV–B&–Ö'’¶W’FVfVÇBvVå÷&æFöÕ÷WV–B‚’À¢W6W%ö–BWV–Bæ÷BçVÆÂ&VfW&Væ6W2V&Æ–2ç&öf–ÆW2†–B’À¢÷&FW%öçVÖ&W"FW‡Bæ÷BçVÆÂVæ—VRÀ¢FG&W75ö–BWV–B&VfW&Væ6W2V&Æ–2æFG&W76W2†–B’öâFVÆWFR6WBçVÆÂÀ¢FVÆ—fW'•öæÖRFW‡Bæ÷BçVÆÂÀ¢FVÆ—fW'•÷†öæRFW‡BÀ¢FG&W75öÆ&VÂFW‡Bæ÷BçVÆÂÀ¢FG&W75öÆ–æRFW‡Bæ÷BçVÆÂÀ¢ÆæFÖ&²FW‡BÀ¢6—G’FW‡Bæ÷BçVÆÂÀ¢7FFRFW‡Bæ÷BçVÆÂÀ¢–æ6öFRFW‡Bæ÷BçVÆÂÀ¢ÆF—GVFRF÷V&ÆR&V6—6–öâÀ¢Æöæv—GVFRF÷V&ÆR&V6—6–öâÀ¢7V'F÷FÂçVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²‡7V'F÷FÂãÒ’À¢FVÆ—fW'•öfVRçVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²†FVÆ—fW'•öfVRãÒ’À¢F÷FÅöÖ÷VçBçVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²‡F÷FÅöÖ÷VçBÒ7V'F÷FÂ²FVÆ—fW'•öfVR’À¢–ÖVçEöÖWF†öBFW‡Bæ÷BçVÆÂ6†V6²‡–ÖVçEöÖWF†öB–â‚t4ôBrÂuU’r’’À¢–ÖVçE÷7FGW2FW‡Bæ÷BçVÆÂFVfVÇBwVæF–ærr6†V6²‡–ÖVçE÷7FGW2–â‚wVæF–ærrÂw–BrÂvf–ÆVBrÂw&VgVæE÷VæF–ærrÂw&VgVæFVBr’’À¢–ÖVçE÷&÷f–FW"FW‡BÀ¢–ÖVçE÷&÷f–FW%ö÷&FW%ö–BFW‡BVæ—VRÀ¢–ÖVçEö–BFW‡BVæ—VRÀ¢÷&FW%÷7FGW2FW‡Bæ÷BçVÆÂFVfVÇBwVæF–ærr6†V6²†÷&FW%÷7FGW2–â‚wVæF–ærrÂv6öæf—&ÖVBrÂw&ö6W76–ærrÂv÷WEöf÷%öFVÆ—fW'’rÂvFVÆ—fW&VBrÂv6æ6VÆÆVBr’’À¢7W7FöÖW%öæ÷FW2FW‡BÀ¢W7F–ÖFVEöFVÆ—fW'•öÖ–â–çFVvW"æ÷BçVÆÂÀ¢W7F–ÖFVEöFVÆ—fW'•öÖ‚–çFVvW"æ÷BçVÆÂÀ¢W7F–ÖFVEöFVÆ—fW'•öBF–ÖW7F×G¢æ÷BçVÆÂÀ¢W‡—&W5öBF–ÖW7F×G¢À¢6æ6VÆÆVE÷&V6öâFW‡BÀ¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚’À¢WFFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFR–æFW‚–bæ÷BW†—7G2÷&FW'5÷W6W%ö7&VFVEö–G‚öâV&Æ–2æ÷&FW'2‡W6W%ö–BÂ7&VFVEöBFW62“°¦7&VFR–æFW‚–bæ÷BW†—7G2÷&FW'5÷7FGW5ö7&VFVEö–G‚öâV&Æ–2æ÷&FW'2†÷&FW%÷7FGW2Â7&VFVEöBFW62“°¦7&VFR–æFW‚–bæ÷BW†—7G2÷&FW'5÷–ÖVçE÷&÷f–FW%ö–G‚öâV&Æ–2æ÷&FW'2‡–ÖVçE÷&÷f–FW%ö÷&FW%ö–B’v†W&R–ÖVçE÷&÷f–FW%ö÷&FW%ö–B—2æ÷BçVÆÃ° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2æ÷&FW%ö—FV×2€¢–BWV–B&–Ö'’¶W’FVfVÇBvVå÷&æFöÕ÷WV–B‚’À¢÷&FW%ö–BWV–Bæ÷BçVÆÂ&VfW&Væ6W2V&Æ–2æ÷&FW'2†–B’öâFVÆWFR666FRÀ¢&öGV7Eö–BWV–B&VfW&Væ6W2V&Æ–2ç&öGV7G2†–B’öâFVÆWFR6WBçVÆÂÀ¢&öGV7EöæÖRFW‡Bæ÷BçVÆÂÀ¢&öGV7Eö6FVv÷'’FW‡Bæ÷BçVÆÂÀ¢&–6RçVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²‡&–6RãÒ’À¢VçF—G’–çFVvW"æ÷BçVÆÂ6†V6²‡VçF—G’â’À¢Væ—BFW‡Bæ÷BçVÆÂÀ¢Æ–æU÷F÷FÂçVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²†Æ–æU÷F÷FÂÒ&–6R¢VçF—G’’À¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFR–æFW‚–bæ÷BW†—7G2÷&FW%ö—FV×5ö÷&FW%ö–G‚öâV&Æ–2æ÷&FW%ö—FV×2†÷&FW%ö–B“° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2æ÷&FW%÷7FGW5öWfVçG2€¢–B&–v–çBvVæW&FVBÇv—22–FVçF—G’&–Ö'’¶W’À¢÷&FW%ö–BWV–Bæ÷BçVÆÂ&VfW&Væ6W2V&Æ–2æ÷&FW'2†–B’öâFVÆWFR666FRÀ¢7FGW2FW‡Bæ÷BçVÆÂ6†V6²‡7FGW2–â‚wVæF–ærrÂv6öæf—&ÖVBrÂw&ö6W76–ærrÂv÷WEöf÷%öFVÆ—fW'’rÂvFVÆ—fW&VBrÂv6æ6VÆÆVBr’’À¢7F÷%÷W6W%ö–BWV–B&VfW&Væ6W2V&Æ–2ç&öf–ÆW2†–B’öâFVÆWFR6WBçVÆÂÀ¢æ÷FRFW‡BÀ¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFR–æFW‚–bæ÷BW†—7G2÷&FW%÷7FGW5öWfVçG5ö÷&FW%ö–G‚öâV&Æ–2æ÷&FW%÷7FGW5öWfVçG2†÷&FW%ö–BÂ7&VFVEöB“° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2æFVÆ—fW'•ö76–væÖVçG2€¢–BWV–B&–Ö'’¶W’FVfVÇBvVå÷&æFöÕ÷WV–B‚’À¢÷&FW%ö–BWV–Bæ÷BçVÆÂVæ—VR&VfW&Væ6W2V&Æ–2æ÷&FW'2†–B’öâFVÆWFR666FRÀ¢FVÆ—fW'•÷W6W%ö–BWV–Bæ÷BçVÆÂ&VfW&Væ6W2V&Æ–2ç&öf–ÆW2†–B’À¢76–væVEö'’WV–Bæ÷BçVÆÂ&VfW&Væ6W2V&Æ–2ç&öf–ÆW2†–B’À¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFR–æFW‚–bæ÷BW†—7G2FVÆ—fW'•ö76–væÖVçG5÷W6W%ö–G‚öâV&Æ–2æFVÆ—fW'•ö76–væÖVçG2†FVÆ—fW'•÷W6W%ö–BÂ7&VFVEöBFW62“° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2ç–ÖVçE÷vV&†ööµöWfVçG2€¢WfVçEö–BFW‡B&–Ö'’¶W’À¢WfVçE÷G—RFW‡Bæ÷BçVÆÂÀ¢&ö6W76VEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFRF&ÆR–bæ÷BW†—7G2V&Æ–2ç–ÖVçE÷&VgVæG2€¢–BWV–B&–Ö'’¶W’FVfVÇBvVå÷&æFöÕ÷WV–B‚’À¢÷&FW%ö–BWV–Bæ÷BçVÆÂ&VfW&Væ6W2V&Æ–2æ÷&FW'2†–B’öâFVÆWFR666FRÀ¢&÷f–FW%÷&VgVæEö–BFW‡BVæ—VRÀ¢Ö÷VçBçVÖW&–2ƒÃ"’æ÷BçVÆÂ6†V6²†Ö÷VçBãÒ’À¢7FGW2FW‡Bæ÷BçVÆÂ6†V6²‡7FGW2–â‚wVæF–ærrÂw&ö6W76VBrÂvf–ÆVBr’’À¢7&VFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚’À¢WFFVEöBF–ÖW7F×G¢æ÷BçVÆÂFVfVÇBæ÷r‚¢“° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'E÷F÷V6…÷WFFVEöB‚§&WGW&ç2G&–vvW"ÆæwVvRÇw7Â6WB6V&6…÷F‚ÒV&Æ–22B@¦&Vv–à¢æWrçWFFVEöB£Òæ÷r‚“°¢&WGW&âæWs°¦VæC°¢BC° ¦7&VFRG&–vvW"&öf–ÆW5÷F÷V6…÷WFFVEöB&Vf÷&RWFFRöâV&Æ–2ç&öf–ÆW2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'E÷F÷V6…÷WFFVEöB‚“°¦7&VFRG&–vvW"&öGV7G5÷F÷V6…÷WFFVEöB&Vf÷&RWFFRöâV&Æ–2ç&öGV7G2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'E÷F÷V6…÷WFFVEöB‚“°¦7&VFRG&–vvW"FG&W76W5÷F÷V6…÷WFFVEöB&Vf÷&RWFFRöâV&Æ–2æFG&W76W2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'E÷F÷V6…÷WFFVEöB‚“°¦7&VFRG&–vvW"7F÷&U÷6WGF–æw5÷F÷V6…÷WFFVEöB&Vf÷&RWFFRöâV&Æ–2ç7F÷&U÷6WGF–æw2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'E÷F÷V6…÷WFFVEöB‚“°¦7&VFRG&–vvW"÷&FW'5÷F÷V6…÷WFFVEöB&Vf÷&RWFFRöâV&Æ–2æ÷&FW'2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'E÷F÷V6…÷WFFVEöB‚“°¦7&VFRG&–vvW"–ÖVçE÷&VgVæG5÷F÷V6…÷WFFVEöB&Vf÷&RWFFRöâV&Æ–2ç–ÖVçE÷&VgVæG2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'E÷F÷V6…÷WFFVEöB‚“° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'Eö7&VFU÷&öf–ÆR‚§&WGW&ç2G&–vvW"ÆæwVvRÇw7Â6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¦&Vv–à¢–ç6W'B–çFòV&Æ–2ç&öf–ÆW2†–BÂgVÆÅöæÖRÂ†öæR¢fÇVW2€¢æWræ–BÀ¢6öÆW66R†çVÆÆ–b‡G&–Ò†æWrç&u÷W6W%öÖWFöFFÓãâvgVÆÅöæÖRr’Ârr’Â7Æ—E÷'B†æWræVÖ–ÂÂtrÂ’’À¢çVÆÆ–b‡G&–Ò†æWrç&u÷W6W%öÖWFöFFÓãâw†öæRr’Ârr¢’öâ6öæfÆ–7B†–B’Fòæ÷F†–æs°¢&WGW&âæWs°¦VæC°¢BC° ¦G&÷G&–vvW"–bW†—7G2V–6¶¶'EöWF…÷W6W%ö7&VFVBöâWF‚çW6W'3°¦7&VFRG&–vvW"V–6¶¶'EöWF…÷W6W%ö7&VFVBgFW"–ç6W'BöâWF‚çW6W'2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'Eö7&VFU÷&öf–ÆR‚“° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'Eö—5öFÖ–â‚§&WGW&ç2&ööÆVâÆæwVvR7Â7F&ÆR6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¢6VÆV7BW†—7G2‡6VÆV7Bg&öÒV&Æ–2ç&öf–ÆW2v†W&Ræ–BÒWF‚çV–B‚’æBç&öÆRÒvFÖ–âr“°¢BC° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'Eö—5öFVÆ—fW'’‡÷W6W%ö–BWV–BFVfVÇBWF‚çV–B‚’§&WGW&ç2&ööÆVâÆæwVvR7Â7F&ÆR6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¢6VÆV7BW†—7G2‡6VÆV7Bg&öÒV&Æ–2æFVÆ—fW'•÷6Æ÷G2Bv†W&RBçW6W%ö–BÒ÷W6W%ö–B“°¢BC° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'Eö7W7FöÖW%ö÷vç5ö÷&FW"‡ö÷&FW%ö–BWV–B§&WGW&ç2&ööÆVâÆæwVvR7Â7F&ÆR6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¢6VÆV7BW†—7G2‡6VÆV7Bg&öÒV&Æ–2æ÷&FW'2òv†W&Ròæ–BÒö÷&FW%ö–BæBòçW6W%ö–BÒWF‚çV–B‚’“°¢BC° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'Eö7W7FöÖW%ö6å÷f–WuöFVÆ—fW'’‡öFVÆ—fW'•÷W6W%ö–BWV–B§&WGW&ç2&ööÆVâÆæwVvR7Â7F&ÆR6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¢6VÆV7BW†—7G2‡6VÆV7Bg&öÒV&Æ–2æFVÆ—fW'•ö76–væÖVçG2B¦ö–âV&Æ–2æ÷&FW'2òöâòæ–BÒBæ÷&FW%ö–@¢v†W&RBæFVÆ—fW'•÷W6W%ö–BÒöFVÆ—fW'•÷W6W%ö–BæBòçW6W%ö–BÒWF‚çV–B‚’“°¢BC° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'E÷w&—FUö÷&FW%öWfVçB‚§&WGW&ç2G&–vvW"ÆæwVvRÇw7Â6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¦&Vv–à¢–bFuö÷Òt”å4U%BrF†Và¢–ç6W'B–çFòV&Æ–2æ÷&FW%÷7FGW5öWfVçG2†÷&FW%ö–BÂ7FGW2Â7F÷%÷W6W%ö–BÂæ÷FR¢fÇVW2†æWræ–BÂæWræ÷&FW%÷7FGW2ÂWF‚çV–B‚’Ât÷&FW"7&VFVBr“°¢VÇ6–böÆBæ÷&FW%÷7FGW2—2F—7F–æ7Bg&öÒæWræ÷&FW%÷7FGW2F†Và¢–ç6W'B–çFòV&Æ–2æ÷&FW%÷7FGW5öWfVçG2†÷&FW%ö–BÂ7FGW2Â7F÷%÷W6W%ö–B¢fÇVW2†æWræ–BÂæWræ÷&FW%÷7FGW2ÂWF‚çV–B‚’“°¢VæB–c°¢&WGW&âæWs°¦VæC°¢BC°¦7&VFRG&–vvW"÷&FW'5÷w&—FU÷7FGW5öWfVçBgFW"–ç6W'B÷"WFFRöb÷&FW%÷7FGW2öâV&Æ–2æ÷&FW'2f÷"V6‚&÷rW†V7WFRgVæ7F–öâV&Æ–2çV–6¶¶'E÷w&—FUö÷&FW%öWfVçB‚“° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'EöW‡—&U÷Vç–Eö÷&FW'2‚§&WGW&ç2–çFVvW"ÆæwVvRÇw7Â6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¦FV6Æ&Reö÷&FW"V&Æ–2æ÷&FW'2W&÷wG—S²eö6÷VçB–çFVvW"£Ò°¦&Vv–à¢f÷"eö÷&FW"–â6VÆV7B¢g&öÒV&Æ–2æ÷&FW'0¢v†W&R–ÖVçEöÖWF†öBÒuU’ræB÷&FW%÷7FGW2ÒwVæF–ærræB–ÖVçE÷7FGW2–â‚wVæF–ærrÂvf–ÆVBr¢æBW‡—&W5öB—2æ÷BçVÆÂæBW‡—&W5öBÃÒæ÷r‚¢÷&FW"'’W‡—&W5öBf÷"WFFR6¶—Æö6¶V@¢Æö÷ ¢WFFRV&Æ–2ç&öGV7G26WB7Fö6µ÷VçF—G’Òç7Fö6µ÷VçF—G’²ö’çVçF—G¢g&öÒV&Æ–2æ÷&FW%ö—FV×2ö’v†W&Rö’æ÷&FW%ö–BÒeö÷&FW"æ–BæBö’ç&öGV7Eö–BÒæ–C°¢WFFRV&Æ–2æ÷&FW'26WB÷&FW%÷7FGW2Òv6æ6VÆÆVBrÂ–ÖVçE÷7FGW2Òvf–ÆVBrÂ6æ6VÆÆVE÷&V6öâÒuVç–B6†V6¶÷WBW‡—&VBp¢v†W&R–BÒeö÷&FW"æ–C°¢eö6÷VçB£Òeö6÷VçB²°¢VæBÆö÷°¢&WGW&âeö6÷VçC°¦VæC°¢BC° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çV–6¶¶'Eö7&VFUö÷&FW"€¢öFG&W75ö–BWV–BÀ¢ö—FV×2§6öæ"À¢÷–ÖVçEöÖWF†öBFW‡@¢§&WGW&ç2F&ÆR€¢–BWV–BÀ¢÷&FW%öçVÖ&W"FW‡BÀ¢7V'F÷FÂçVÖW&–2À¢FVÆ—fW'•öfVRçVÖW&–2À¢F÷FÅöÖ÷VçBçVÖW&–2À¢–ÖVçEöÖWF†öBFW‡BÀ¢W7F–ÖFVEöFVÆ—fW'•öÖ–â–çFVvW"À¢W7F–ÖFVEöFVÆ—fW'•öÖ‚–çFVvW ¢¦ÆæwVvRÇw7Â6V7W&—G’FVf–æW"6WB6V&6…÷F‚ÒV&Æ–22B@¦FV6Æ&P¢e÷W6W%ö–BWV–B£ÒWF‚çV–B‚“°¢eöFG&W72V&Æ–2æFG&W76W2W&÷wG—S°¢e÷&öf–ÆRV&Æ–2ç&öf–ÆW2W&÷wG—S°¢e÷6WGF–æw2V&Æ–2ç7F÷&U÷6WGF–æw2W&÷wG—S°¢e÷&öGV7BV&Æ–2ç&öGV7G2W&÷wG—S°¢eö—FVÒ§6öæ#°¢e÷&öGV7Eö–BWV–C°¢e÷VçF—G’–çFVvW#°¢e÷7V'F÷FÂçVÖW&–2ƒÃ"’£Ò°¢eöFVÆ—fW'•öfVRçVÖW&–2ƒÃ"’£Ò°¢e÷F÷FÂçVÖW&–2ƒÃ"“°¢eö÷&FW%ö–BWV–C°¢eö÷&FW%öçVÖ&W"FW‡C°¢eöÖ–â–çFVvW#°¢eöÖ‚–çFVvW#°¢eöW‡—&W5öBF–ÖW7F×G£°¢e÷–ÖVçEöÖWF†öBFW‡B£ÒWW"‡G&–Ò‡÷–ÖVçEöÖWF†öB’“°¢eö—FVÕö6÷VçB–çFVvW#°¦&Vv–à¢–be÷W6W%ö–B—2çVÆÂF†Vâ&—6RW†6WF–öâtWF†VçF–6F–öâ&WV—&VBrW6–ærW'&6öFRÒs#ƒs²VæB–c°¢–be÷–ÖVçEöÖWF†öBæ÷B–â‚t4ôBrÂuU’r’F†Vâ&—6RW†6WF–öâuVç7W÷'FVB–ÖVçBÖWF†öBs²VæB–c°¢–b§6öæ%÷G—Vöb‡ö—FV×2’Ãâv'&’rF†Vâ&—6RW†6WF–öât6'B×W7B&RÆ—7Böb&öGV7G2s²VæB–c°¢eö—FVÕö6÷VçB£Ò§6öæ%ö'&•öÆVæwF‚‡ö—FV×2“°¢–beö—FVÕö6÷VçBÂ÷"eö—FVÕö6÷VçBâƒF†Vâ&—6RW†6WF–öât6'B—FVÒ6÷VçB—2–çfÆ–Bs²VæB–c°¢–b‡6VÆV7B6÷VçB†F—7F–æ7BfÇVRÓãâw&öGV7Eö–Br’g&öÒ§6öæ%ö'&•öVÆVÖVçG2‡ö—FV×2’’Ãâeö—FVÕö6÷VçBF†Và¢&—6RW†6WF–öât6'B6öçF–ç2GWÆ–6FR&öGV7G2s°¢VæB–c°¢W&f÷&ÒV&Æ–2çV–6¶¶'EöW‡—&U÷Vç–Eö÷&FW'2‚“° ¢6VÆV7B¢–çFòeöFG&W72g&öÒV&Æ–2æFG&W76W2v†W&RFG&W76W2æ–BÒöFG&W75ö–BæBFG&W76W2çW6W%ö–BÒe÷W6W%ö–Bf÷"6†&S°¢–bæ÷Bf÷VæBF†Vâ&—6RW†6WF–öâu6VÆV7B6fVBFVÆ—fW'’FG&W72s²VæB–c°¢6VÆV7B¢–çFòe÷&öf–ÆRg&öÒV&Æ–2ç&öf–ÆW2v†W&R&öf–ÆW2æ–BÒe÷W6W%ö–C°¢6VÆV7B¢–çFòe÷6WGF–æw2g&öÒV&Æ–2ç7F÷&U÷6WGF–æw2v†W&R6–ævÆWFöâÒG'VS°¢eöÖ–â£Òe÷6WGF–æw2æW7F–ÖFUöÖ–åöÖ–çWFW3°¢eöÖ‚£Òe÷6WGF–æw2æW7F–ÖFUöÖ…öÖ–çWFW3°¢eöW‡—&W5öB£Ò66Rv†Vâe÷–ÖVçEöÖWF†öBÒuU’rF†Vâæ÷r‚’²–çFW'fÂs#Ö–çWFW2rVÇ6RçVÆÂVæC° ¢ÒÒÆö6²&öGV7G2–âFWFW&Ö–æ—7F–2÷&FW"â6öæ7W'&VçB6†V6¶÷WG26ææ÷B÷fW'6VÆÂ7Fö6²à¢f÷"eö—FVÒ–à¢6VÆV7BfÇVRg&öÒ§6öæ%ö'&•öVÆVÖVçG2‡ö—FV×2’÷&FW"'’‡fÇVRÓãâw&öGV7Eö–Br“£§WV–@¢Æö÷ ¢&Vv–à¢e÷&öGV7Eö–B£Ò‡eö—FVÒÓãâw&öGV7Eö–Br“£§WV–C°¢e÷VçF—G’£Ò‡eö—FVÒÓãâwVçF—G’r“£¦–çFVvW#°¢W†6WF–öâv†Vâ÷F†W'2F†Và¢&—6RW†6WF–öât6'B6öçF–ç2â–çfÆ–B&öGV7B÷"VçF—G’s°¢VæC°¢–be÷VçF—G’Â÷"e÷VçF—G’âSF†Vâ&—6RW†6WF–öâu&öGV7BVçF—G’—2–çfÆ–Bs²VæB–c°¢6VÆV7B¢–çFòe÷&öGV7Bg&öÒV&Æ–2ç&öGV7G2v†W&R&öGV7G2æ–BÒe÷&öGV7Eö–BæB—5ö7F—fRf÷"WFFS°¢–bæ÷Bf÷VæBF†Vâ&—6RW†6WF–öât&öGV7B—2æòÆöævW"f–Æ&ÆRs²VæB–c°¢–be÷&öGV7Bç7Fö6µ÷VçF—G’Âe÷VçF—G’F†Vâ&—6RW†6WF–öâtæ÷BVæ÷Vv‚7Fö6²f÷"RrÂe÷&öGV7BææÖS²VæB–c°¢e÷7V'F÷FÂ£Òe÷7V'F÷FÂ²‡e÷&öGV7Bç&–6R¢e÷VçF—G’“°¢VæBÆö÷° ¢eöFVÆ—fW'•öfVR£Ò66Rv†Vâe÷7V'F÷FÂãÒe÷6WGF–æw2æg&VUöFVÆ—fW'•÷F‡&W6†öÆBF†VâVÇ6Re÷6WGF–æ}ùÓ»h‘éì¶»§q«^vIÎÂˆ™]\›ŽÂˆ[™YŽÂˆYˆÜÛÝ›Ý[ˆ
-KŠH[ˆ˜Z\ÙH^Ù\[Ûˆ	Ñ[]™\žHÛÝ]\Ý™HHÜˆ‰ÎÈ[™YŽÂˆ\™›Ü›HHœ›ÛHX›XËœ›Ùš[\ÈÚ\™HYHÝ\Ù\—ÚY›Üˆ\]NÂˆYˆ›Ý›Ý[™[ˆ˜Z\ÙH^Ù\[Ûˆ	Õ\Ù\ˆ›Ý›Ý[™	ÎÈ[™YŽÂˆ[]Hœ›ÛHX›XË™[]™\žWÜÛÝÈÚ\™H\Ù\—ÚYHÝ\Ù\—ÚY[™ÛÝˆÜÛÝÂˆ[œÙ\[ÈX›XË™[]™\žWÜÛÝÈ
-ÛÝ\Ù\—ÚY
-H˜[Y\È
-ÜÛÝÝ\Ù\—ÚY
-BˆÛˆÛÛ™›XÝ
-ÛÝ
-HÈ\]HÙ]\Ù\—ÚYH^ÛYY\Ù\—ÚY\ÜÚYÛ™YØ]H›ÝÊ
-NÂˆ\]HX›XËœ›Ùš[\ÈÙ]›ÛHH	ØÝ\ÝÛY\‰ÈÚ\™H›ÛHH	Ù[]™\žIÈ[™Y›Ý[ˆ
-Ù[XÝ\Ù\—ÚYœ›ÛHX›XË™[]™\žWÜÛÝÊNÂˆ\]HX›XËœ›Ùš[\ÈÙ]›ÛHH	Ù[]™\žIÈÚ\™HYHÝ\Ù\—ÚYÂ™[™Â‰	Â‚˜Ü™X]HÜˆ™\XÙH[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØYZ[—ÜÝ[[X\žJ
-Bœ™]\›œÈX›H
-ˆÝ[ÛÜ™\œÈšYÚ[Ù^WÛÜ™\œÈšYÚ[Ù^WÜØ[\È[Y\šXËÙYZ×ÜØ[\È[Y\šXË[ÛÜØ[\È[Y\šXËˆ[™[™×ÛÜ™\œÈšYÚ[XÝ]™WÙ[]™\šY\ÈšYÚ[[]™\™YÛÜ™\œÈšYÚ[Ø[˜Ù[YÛÜ™\œÈšYÚ[Ý×ÜÝØÚ×Ü›ÙXÝÈšYÚ[ŠB›[™ÝXYÙHÜÜ[ÝX›HÙXÝ\š]HYš[™\ˆÙ]ÙX\˜ÚÜ]HX›XÈ\È		˜™YÚ[‚ˆYˆ›ÝX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-H[ˆ˜Z\ÙH^Ù\[Ûˆ	ÐYZ[š\Ý˜]ÜˆXØÙ\ÜÈ™\]Z\™Y	È\Ú[™È\œ˜ÛÙHH	ÍLIÎÈ[™YŽÂˆ™]\›ˆ]Y\žHÙ[XÝˆÛÝ[
+-- QuickKart: single-store schema, transactional checkout, role controls, and RLS.
+create extension if not exists pgcrypto;
+revoke create on schema public from public, anon, authenticated;
 
-ŠNŽ˜šYÚ[ˆÛÝ[
+create sequence if not exists public.quickkart_order_number_seq;
 
-ŠHš[\ˆ
-Ú\™HË˜Ü™X]YØ]H]WÝ[˜Ê	Ù^IË›ÝÊ
-JJNŽ˜šYÚ[ˆÛØ[\ØÙJÝ[JËÝ[Ø[[Ý[
-Hš[\ˆ
-Ú\™HË˜Ü™X]YØ]H]WÝ[˜Ê	Ù^IË›ÝÊ
-JH[™Ëœ^[Y[ÜÝ]\ÈH	ÜZY	ÊK
-KˆÛØ[\ØÙJÝ[JËÝ[Ø[[Ý[
-Hš[\ˆ
-Ú\™HË˜Ü™X]YØ]H›ÝÊ
-HH[\˜[	ÍÈ^\ÉÈ[™Ëœ^[Y[ÜÝ]\ÈH	ÜZY	ÊK
-KˆÛØ[\ØÙJÝ[JËÝ[Ø[[Ý[
-Hš[\ˆ
-Ú\™HË˜Ü™X]YØ]H]WÝ[˜Ê	Û[Û	Ë›ÝÊ
-JH[™Ëœ^[Y[ÜÝ]\ÈH	ÜZY	ÊK
-KˆÛÝ[
+create table if not exists public.profiles (
+  id uuid primary key references auth.users(id) on delete cascade,
+  full_name text not null default '',
+  phone text,
+  role text not null default 'customer' check (role in ('customer', 'admin', 'delivery')),
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
 
-ŠHš[\ˆ
-Ú\™HË›Ü™\—ÜÝ]\È[ˆ
-	Ü[™[™ÉË	ØÛÛ™š\›YY	ÊJNŽ˜šYÚ[ˆÛÝ[
+create table if not exists public.delivery_slots (
+  slot smallint primary key check (slot in (1, 2)),
+  user_id uuid not null unique references public.profiles(id) on delete cascade,
+  assigned_at timestamptz not null default now()
+);
 
-ŠHš[\ˆ
-Ú\™HË›Ü™\—ÜÝ]\ÈH	ÛÝ]Ù›Ü—Ù[]™\žIÊNŽ˜šYÚ[ˆÛÝ[
+create table if not exists public.products (
+  id bigint generated by default as identity primary key,
+  name text not null,
+  description text not null default '',
+  category text not null,
+  unit text not null,
+  price numeric(10,2) not null check (price >= 0),
+  mrp numeric(10,2) not null check (mrp >= price),
+  image_url text,
+  emoji text not null default 'ðŸ›’',
+  stock_quantity integer not null default 0 check (stock_quantity >= 0),
+  low_stock_threshold integer not null default 5 check (low_stock_threshold >= 0),
+  is_active boolean not null default true,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
 
-ŠHš[\ˆ
-Ú\™HË›Ü™\—ÜÝ]\ÈH	Ù[]™\™Y	ÊNŽ˜šYÚ[ˆÛÝ[
+create index if not exists products_active_category_idx on public.products (category, name) where is_active;
+create index if not exists products_low_stock_idx on public.products (stock_quantity) where is_active;
 
-ŠHš[\ˆ
-Ú\™HË›Ü™\—ÜÝ]\ÈH	ØØ[˜Ù[Y	ÊNŽ˜šYÚ[ˆ
-Ù[XÝÛÝ[
+create table if not exists public.addresses (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles(id) on delete cascade,
+  label text not null check (label in ('Home', 'Work', 'Other')),
+  address_line text not null,
+  landmark text,
+  city text not null,
+  state text not null,
+  pincode text not null,
+  latitude double precision,
+  longitude double precision,
+  is_default boolean not null default false,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
 
-ŠHœ›ÛHX›XËœ›ÙXÝÈÚ\™Hš\×ØXÝ]™H[™œÝØÚ×Ü]X[]HH›Ý×ÜÝØÚ×Ý™\ÚÛ
-NŽ˜šYÚ[ˆœ›ÛHX›XË›Ü™\œÈÎÂ™[™Â‰	Â‚˜Ü™X]HÜˆ™\XÙH[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø\WÝÙXšÛÚÊˆÙ]™[ÚY^ˆÙ]™[Ý\H^ˆÜ›ÝšY\—ÛÜ™\—ÚY^ˆÜ^[Y[ÚY^ˆØ[[Ý[ÜZ\ÙHšYÚ[ŠBœ™]\›œÈ›ÛÛX[ˆ[™ÝXYÙHÜÜ[ÙXÝ\š]HYš[™\ˆÙ]ÙX\˜ÚÜ]HX›XÈ\È		™XÛ\™H—ÛÜ™\ˆX›XË›Ü™\œÉ\›ÝÝ\NÂ˜™YÚ[‚ˆ[œÙ\[ÈX›XËœ^[Y[ÝÙXšÛÚ×Ù]™[È
-]™[ÚY]™[Ý\JH˜[Y\È
-Ù]™[ÚYÙ]™[Ý\JBˆÛˆÛÛ™›XÝ
-]™[ÚY
-HÈ›Ý[™ÎÂˆYˆ›Ý›Ý[™[ˆ™]\›ˆYNÈ[™YŽÂˆ\™›Ü›HX›XËœ]ZXÚÚØ\Ù^\™WÝ[œZYÛÜ™\œÊ
-NÂˆÙ[XÝ
-ˆ[È—ÛÜ™\ˆœ›ÛHX›XË›Ü™\œÈÚ\™H^[Y[Ü›ÝšY\—ÛÜ™\—ÚYHÜ›ÝšY\—ÛÜ™\—ÚY›Üˆ\]NÂˆYˆ›Ý›Ý[™[ˆ˜Z\ÙH^Ù\[Ûˆ	ÕÙXšÛÚÈÜ™\ˆ›Ý›Ý[™	ÎÈ[™YŽÂˆYˆÙ]™[Ý\HH	Ü^[Y[˜Ø\\™Y	È[‚ˆYˆØ[[Ý[ÜZ\ÙHˆ›Ý[™
-—ÛÜ™\‹Ý[Ø[[Ý[
-ˆL
-NŽ˜šYÚ[[ˆ˜Z\ÙH^Ù\[Ûˆ	ÕÙXšÛÚÈ[[Ý[Z\ÛX]Ú	ÎÈ[™YŽÂˆYˆ—ÛÜ™\‹›Ü™\—ÜÝ]\ÈH	ØØ[˜Ù[Y	È[‚ˆ\]HX›XË›Ü™\œÈÙ]^[Y[ÜÝ]\ÈH	Ü™Y[™Ü[™[™ÉË^[Y[ÚYHÜ^[Y[ÚYÚ\™HYH—ÛÜ™\‹šYÂˆ[œÙ\[ÈX›XËœ^[Y[Ü™Y[™È
-Ü™\—ÚY[[Ý[Ý]\ÊH˜[Y\È
-—ÛÜ™\‹šY—ÛÜ™\‹Ý[Ø[[Ý[	Ü[™[™ÉÊHÛˆÛÛ™›XÝÈ›Ý[™ÎÂˆ[ÚYˆ—ÛÜ™\‹œ^[Y[ÜÝ]\È[ˆ
-	Ü[™[™ÉË	Ù˜Z[Y	ÊH[‚ˆ\]HX›XË›Ü™\œÈÙ]^[Y[ÜÝ]\ÈH	ÜZY	Ë^[Y[ÚYHÜ^[Y[ÚYˆÜ™\—ÜÝ]\ÈHØ\ÙHÚ[ˆÜ™\—ÜÝ]\ÈH	Ü[™[™ÉÈ[ˆ	ØÛÛ™š\›YY	È[ÙHÜ™\—ÜÝ]\È[™Ú\™HYH—ÛÜ™\‹šYÂˆ[™YŽÂˆ[ÚYˆÙ]™[Ý\HH	Ü^[Y[™˜Z[Y	È[™—ÛÜ™\‹œ^[Y[ÜÝ]\ÈH	Ü[™[™ÉÈ[‚ˆ\]HX›XË›Ü™\œÈÙ]^[Y[ÜÝ]\ÈH	Ù˜Z[Y	ÈÚ\™HYH—ÛÜ™\‹šYÂˆ[ÚYˆÙ]™[Ý\HH	Ü™Y[™œ›ØÙ\ÜÙY	È[‚ˆ\]HX›XË›Ü™\œÈÙ]^[Y[ÜÝ]\ÈH	Ü™Y[™Y	ÈÚ\™HYH—ÛÜ™\‹šY[™^[Y[ÜÝ]\ÈH	Ü™Y[™Ü[™[™ÉÎÂˆ\]HX›XËœ^[Y[Ü™Y[™ÈÙ]Ý]\ÈH	Ü›ØÙ\ÜÙY	Ë›ÝšY\—Ü™Y[™ÚYHÜ^[Y[ÚYˆÚ\™HÜ™\—ÚYH—ÛÜ™\‹šY[™Ý]\ÈH	Ü[™[™ÉÎÂˆ[ÚYˆÙ]™[Ý\HH	Ü™Y[™™˜Z[Y	È[‚ˆ\]HX›XËœ^[Y[Ü™Y[™ÈÙ]Ý]\ÈH	Ù˜Z[Y	Ë›ÝšY\—Ü™Y[™ÚYHÜ^[Y[ÚYˆÚ\™HÜ™\—ÚYH—ÛÜ™\‹šY[™Ý]\È[ˆ
-	Ü[™[™ÉË	Ù˜Z[Y	ÊNÂˆ[™YŽÂˆ™]\›ˆYNÂ™[™Â‰	Â‚˜Ü™X]HÜˆ™\XÙH[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ùš[˜[^™WÜ™Y[™
-ÛÜ™\—ÚY]ZYÜ›ÝšY\—Ü™Y[™ÚY^Ü™Y[™ÜÝ]\È^Y˜][	Ü›ØÙ\ÜÙY	ÊBœ™]\›œÈ›ÚY[™ÝXYÙHÜÜ[ÙXÝ\š]HYš[™\ˆÙ]ÙX\˜ÚÜ]HX›XÈ\È		˜™YÚ[‚ˆYˆÜ™Y[™ÜÝ]\È›Ý[ˆ
-	Ü[™[™ÉË	Ü›ØÙ\ÜÙY	Ë	Ù˜Z[Y	ÊH[ˆ˜Z\ÙH^Ù\[Ûˆ	Ò[˜[Y™Y[™Ý]\ÉÎÈ[™YŽÂˆYˆ]]ZY
+create index if not exists addresses_user_idx on public.addresses (user_id, is_default desc, created_at desc);
+create unique index if not exists addresses_one_default_per_user on public.addresses (user_id) where is_default;
 
-H\È›Ý[[™›ÝX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-H[ˆ˜Z\ÙH^Ù\[Ûˆ	ÐYZ[š\Ý˜]ÜˆXØÙ\ÜÈ™\]Z\™Y	È\Ú[™È\œ˜ÛÙHH	ÍLIÎÈ[™YŽÂˆYˆÜ™Y[™ÜÝ]\ÈH	Ü›ØÙ\ÜÙY	È[‚ˆ\]HX›XË›Ü™\œÈÙ]^[Y[ÜÝ]\ÈH	Ü™Y[™Y	ÈÚ\™HYHÛÜ™\—ÚY[™^[Y[ÜÝ]\ÈH	Ü™Y[™Ü[™[™ÉÎÂˆ[™YŽÂˆ\]HX›XËœ^[Y[Ü™Y[™ÈÙ]›ÝšY\—Ü™Y[™ÚYHÜ›ÝšY\—Ü™Y[™ÚYÝ]\ÈHÜ™Y[™ÜÝ]\ÂˆÚ\™HÜ™\—ÚYHÛÜ™\—ÚY[™Ý]\ÈH	Ü[™[™ÉÎÂˆYˆ›Ý›Ý[™[‚ˆ[œÙ\[ÈX›XËœ^[Y[Ü™Y[™È
-Ü™\—ÚY›ÝšY\—Ü™Y[™ÚY[[Ý[Ý]\ÊBˆÙ[XÝËšYÜ›ÝšY\—Ü™Y[™ÚYËÝ[Ø[[Ý[Ü™Y[™ÜÝ]\Èœ›ÛHX›XË›Ü™\œÈÈÚ\™HËšYHÛÜ™\—ÚYˆÛˆÛÛ™›XÝ
-›ÝšY\—Ü™Y[™ÚY
-HÈ\]HÙ]Ý]\ÈH^ÛYYœÝ]\ÎÂˆ[™YŽÂ™[™Â‰	Â‚˜Ü™X]HÜˆ™\XÙH[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø›ÛÝÝ˜\ØYZ[ŠÙ[XZ[^
-Bœ™]\›œÈ]ZY[™ÝXYÙHÜÜ[ÙXÝ\š]HYš[™\ˆÙ]ÙX\˜ÚÜ]HX›XÈ\È		™XÛ\™H—Ý\Ù\—ÚY]ZYÂ˜™YÚ[‚ˆYˆÙ\ÜÚ[Û—Ý\Ù\ˆ›Ý[ˆ
-	ÜÜÝÜ™\ÉË	ÜÝ\X˜\ÙWØYZ[‰ÊH[ˆ˜Z\ÙH^Ù\[Ûˆ	Ô[ˆ\È[˜Ý[Ûˆœ›ÛHHÝ\X˜\ÙHÔSY]Ü‰ÎÈ[™YŽÂˆYˆ^\ÝÈ
-Ù[XÝHœ›ÛHX›XËœ›Ùš[\ÈÚ\™H›ÛHH	ØYZ[‰ÊH[ˆ˜Z\ÙH^Ù\[Ûˆ	Ð[ˆYZ[š\Ý˜]Üˆ\È[™XYHÛÛ™šYÝ\™Y	ÎÈ[™YŽÂˆÙ[XÝY[È—Ý\Ù\—ÚYœ›ÛH]]\Ù\œÈÚ\™HÝÙ\Š[XZ[
-HHÝÙ\Šš[JÙ[XZ[
-JNÂˆYˆ—Ý\Ù\—ÚY\È[[ˆ˜Z\ÙH^Ù\[Ûˆ	ÐÜ™X]H[™ÛÛ™š\›HHÝÛ™\ˆXØÛÝ[š\œÝ	ÎÈ[™YŽÂˆ\]HX›XËœ›Ùš[\ÈÙ]›ÛHH	ØYZ[‰ÈÚ\™HYH—Ý\Ù\—ÚYÂˆ™]\›ˆ—Ý\Ù\—ÚYÂ™[™Â‰	Â‚˜[\ˆX›HX›XËœ›Ùš[\È[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XË™[]™\žWÜÛÝÈ[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XËœ›ÙXÝÈ[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XË˜Y™\ÜÙ\È[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XËœÝÜ™WÜÙ][™ÜÈ[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XË›Ü™\œÈ[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XË›Ü™\—Ú][\È[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XË›Ü™\—ÜÝ]\×Ù]™[È[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XË™[]™\žWØ\ÜÚYÛ›Y[È[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XËœ^[Y[ÝÙXšÛÚ×Ù]™[È[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ˜[\ˆX›HX›XËœ^[Y[Ü™Y[™È[˜X›H›ÝÈ]™[ÙXÝ\š]NÂ‚™›ÜÛXÞHYˆ^\ÝÈ›Ùš[\×Ü™XYÜÙ[—ÛÜ—ØYZ[ˆÛˆX›XËœ›Ùš[\ÎÂ˜Ü™X]HÛXÞH›Ùš[\×Ü™XYÜÙ[—ÛÜ—ØYZ[ˆÛˆX›XËœ›Ùš[\È›ÜˆÙ[XÝÈ]][XØ]Y\Ú[™È
-ˆYH
-Ù[XÝ]]ZY
+create table if not exists public.store_settings (
+  singleton boolean primary key default true check (singleton),
+  store_name text not null default 'QuickKart',
+  currency text not null default 'INR' check (currency = 'INR'),
+  delivery_fee numeric(10,2) not null default 25 check (delivery_fee >= 0),
+  free_delivery_threshold numeric(10,2) not null default 499 check (free_delivery_threshold >= 0),
+  estimate_min_minutes integer not null default 30 check (estimate_min_minutes > 0),
+  estimate_max_minutes integer not null default 45 check (estimate_max_minutes >= estimate_min_minutes),
+  updated_at timestamptz not null default now()
+);
 
-JHÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-HÜˆX›XËœ]ZXÚÚØ\ØÝ\ÝÛY\—ØØ[—ÝšY]×Ù[]™\žJY
-BŠNÂ™›ÜÛXÞHYˆ^\ÝÈ›Ùš[\×Ý\]WÜÙ[ˆÛˆX›XËœ›Ùš[\ÎÂ˜Ü™X]HÛXÞH›Ùš[\×Ý\]WÜÙ[ˆÛˆX›XËœ›Ùš[\È›Üˆ\]HÈ]][XØ]Y\Ú[™È
-YH
-Ù[XÝ]]ZY
+insert into public.store_settings (singleton) values (true) on conflict (singleton) do nothing;
 
-JJHÚ]ÚXÚÈ
-YH
-Ù[XÝ]]ZY
+create table if not exists public.orders (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references public.profiles(id),
+  order_number text not null unique,
+  address_id uuid references public.addresses(id) on delete set null,
+  delivery_name text not null,
+  delivery_phone text,
+  address_label text not null,
+  address_line text not null,
+  landmark text,
+  city text not null,
+  state text not null,
+  pincode text not null,
+  latitude double precision,
+  longitude double precision,
+  subtotal numeric(10,2) not null check (subtotal >= 0),
+  delivery_fee numeric(10,2) not null check (delivery_fee >= 0),
+  total_amount numeric(10,2) not null check (total_amount = subtotal + delivery_fee),
+  payment_method text not null check (payment_method in ('COD', 'UPI')),
+  payment_status text not null default 'pending' check (payment_status in ('pending', 'paid', 'failed', 'refund_pending', 'refunded')),
+  payment_provider text,
+  payment_provider_order_id text unique,
+  payment_id text unique,
+  order_status text not null default 'pending' check (order_status in ('pending', 'confirmed', 'processing', 'out_for_delivery', 'delivered', 'cancelled')),
+  customer_notes text,
+  estimated_delivery_min integer not null,
+  estimated_delivery_max integer not null,
+  estimated_delivery_at timestamptz not null,
+  expires_at timestamptz,
+  cancelled_reason text,
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
 
-JJNÂ‚™›ÜÛXÞHYˆ^\ÝÈ›ÙXÝ×ÜX›X×Ü™XYÛˆX›XËœ›ÙXÝÎÂ˜Ü™X]HÛXÞH›ÙXÝ×ÜX›X×Ü™XYÛˆX›XËœ›ÙXÝÈ›ÜˆÙ[XÝÈ[›Û‹]][XØ]Y\Ú[™È
-\×ØXÝ]™HÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-JNÂ™›ÜÛXÞHYˆ^\ÝÈ›ÙXÝ×ØYZ[—ÝÜš]HÛˆX›XËœ›ÙXÝÎÂ˜Ü™X]HÛXÞH›ÙXÝ×ØYZ[—ÝÜš]HÛˆX›XËœ›ÙXÝÈ›Üˆ[È]][XØ]Y\Ú[™È
-X›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-JHÚ]ÚXÚÈ
-X›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-JNÂ‚™›ÜÛXÞHYˆ^\ÝÈY™\ÜÙ\×ÛÝÛ™\—Ø[ÛˆX›XË˜Y™\ÜÙ\ÎÂ˜Ü™X]HÛXÞHY™\ÜÙ\×ÛÝÛ™\—Ø[ÛˆX›XË˜Y™\ÜÙ\È›Üˆ[È]][XØ]Y\Ú[™È
-\Ù\—ÚYH
-Ù[XÝ]]ZY
+create index if not exists orders_user_created_idx on public.orders (user_id, created_at desc);
+create index if not exists orders_status_created_idx on public.orders (order_status, created_at desc);
+create index if not exists orders_payment_provider_idx on public.orders (payment_provider_order_id) where payment_provider_order_id is not null;
 
-JJHÚ]ÚXÚÈ
-\Ù\—ÚYH
-Ù[XÝ]]ZY
+create table if not exists public.order_items (
+  id uuid primary key default gen_random_uuid(),
+  order_id uuid not null references public.orders(id) on delete cascade,
+  product_id bigint references public.products(id) on delete set null,
+  product_name text not null,
+  product_category text not null,
+  price numeric(10,2) not null check (price >= 0),
+  quantity integer not null check (quantity > 0),
+  unit text not null,
+  line_total numeric(10,2) not null check (line_total = price * quantity),
+  created_at timestamptz not null default now()
+);
 
-JJNÂ‚™›ÜÛXÞHYˆ^\ÝÈÙ][™Ü×ÜX›X×Ü™XYÛˆX›XËœÝÜ™WÜÙ][™ÜÎÂ˜Ü™X]HÛXÞHÙ][™Ü×ÜX›X×Ü™XYÛˆX›XËœÝÜ™WÜÙ][™ÜÈ›ÜˆÙ[XÝÈ[›Û‹]][XØ]Y\Ú[™È
-YJNÂ™›ÜÛXÞHYˆ^\ÝÈÙ][™Ü×ØYZ[—ÝÜš]HÛˆX›XËœÝÜ™WÜÙ][™ÜÎÂ˜Ü™X]HÛXÞHÙ][™Ü×ØYZ[—ÝÜš]HÛˆX›XËœÝÜ™WÜÙ][™ÜÈ›Üˆ\]HÈ]][XØ]Y\Ú[™È
-X›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-JHÚ]ÚXÚÈ
-X›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-JNÂ‚™›ÜÛXÞHYˆ^\ÝÈÜ™\œ×ØÝ\ÝÛY\—ØYZ[—Ù[]™\žWÜ™XYÛˆX›XË›Ü™\œÎÂ˜Ü™X]HÛXÞHÜ™\œ×ØÝ\ÝÛY\—ØYZ[—Ù[]™\žWÜ™XYÛˆX›XË›Ü™\œÈ›ÜˆÙ[XÝÈ]][XØ]Y\Ú[™È
-\Ù\—ÚYH
-Ù[XÝ]]ZY
+create index if not exists order_items_order_idx on public.order_items (order_id);
 
-JHÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-HÜˆ^\ÝÈ
-ˆÙ[XÝHœ›ÛHX›XË™[]™\žWØ\ÜÚYÛ›Y[ÈÚ\™H›Ü™\—ÚYHÜ™\œËšY[™™[]™\žWÝ\Ù\—ÚYH
-Ù[XÝ]]ZY
+create table if not exists public.order_status_events (
+  id bigint generated always as identity primary key,
+  order_id uuid not null references public.orders(id) on delete cascade,
+  status text not null check (status in ('pending', 'confirmed', 'processing', 'out_for_delivery', 'delivered', 'cancelled')),
+  actor_user_id uuid references public.profiles(id) on delete set null,
+  note text,
+  created_at timestamptz not null default now()
+);
 
-JBŠJNÂ‚™›ÜÛXÞHYˆ^\ÝÈÜ™\—Ú][\×ØXØÙ\ÜÚX›WÜ™XYÛˆX›XË›Ü™\—Ú][\ÎÂ˜Ü™X]HÛXÞHÜ™\—Ú][\×ØXØÙ\ÜÚX›WÜ™XYÛˆX›XË›Ü™\—Ú][\È›ÜˆÙ[XÝÈ]][XØ]Y\Ú[™È
-ˆ^\ÝÈ
-Ù[XÝHœ›ÛHX›XË›Ü™\œÈÈÚ\™HËšYHÜ™\—Ú][\Ë›Ü™\—ÚY[™ˆ
-Ë\Ù\—ÚYH
-Ù[XÝ]]ZY
+create index if not exists order_status_events_order_idx on public.order_status_events (order_id, created_at);
 
-JHÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-HÜˆ^\ÝÈ
-ˆÙ[XÝHœ›ÛHX›XË™[]™\žWØ\ÜÚYÛ›Y[ÈÚ\™H›Ü™\—ÚYHËšY[™™[]™\žWÝ\Ù\—ÚYH
-Ù[XÝ]]ZY
+create table if not exists public.delivery_assignments (
+  id uuid primary key default gen_random_uuid(),
+  order_id uuid not null unique references public.orders(id) on delete cascade,
+  delivery_user_id uuid not null references public.profiles(id),
+  assigned_by uuid not null references public.profiles(id),
+  created_at timestamptz not null default now()
+);
 
-JBˆ
-JJBŠNÂ‚™›ÜÛXÞHYˆ^\ÝÈÜ™\—Ù]™[×ØXØÙ\ÜÚX›WÜ™XYÛˆX›XË›Ü™\—ÜÝ]\×Ù]™[ÎÂ˜Ü™X]HÛXÞHÜ™\—Ù]™[×ØXØÙ\ÜÚX›WÜ™XYÛˆX›XË›Ü™\—ÜÝ]\×Ù]™[È›ÜˆÙ[XÝÈ]][XØ]Y\Ú[™È
-ˆ^\ÝÈ
-Ù[XÝHœ›ÛHX›XË›Ü™\œÈÈÚ\™HËšYHÜ™\—ÜÝ]\×Ù]™[Ë›Ü™\—ÚY[™ˆ
-Ë\Ù\—ÚYH
-Ù[XÝ]]ZY
+create index if not exists delivery_assignments_user_idx on public.delivery_assignments (delivery_user_id, created_at desc);
 
-JHÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-HÜˆ^\ÝÈ
-ˆÙ[XÝHœ›ÛHX›XË™[]™\žWØ\ÜÚYÛ›Y[ÈÚ\™H›Ü™\—ÚYHËšY[™™[]™\žWÝ\Ù\—ÚYH
-Ù[XÝ]]ZY
+create table if not exists public.payment_webhook_events (
+  event_id text primary key,
+  event_type text not null,
+  processed_at timestamptz not null default now()
+);
 
-JBˆ
-JJBŠNÂ‚™›ÜÛXÞHYˆ^\ÝÈ[]™\žWÜÛÝ×ØYZ[—ÛÜ—ÜÙ[—Ü™XYÛˆX›XË™[]™\žWÜÛÝÎÂ˜Ü™X]HÛXÞH[]™\žWÜÛÝ×ØYZ[—ÛÜ—ÜÙ[—Ü™XYÛˆX›XË™[]™\žWÜÛÝÈ›ÜˆÙ[XÝÈ]][XØ]Y\Ú[™È
-\Ù\—ÚYH
-Ù[XÝ]]ZY
+create table if not exists public.payment_refunds (
+  id uuid primary key default gen_random_uuid(),
+  order_id uuid not null references public.orders(id) on delete cascade,
+  provider_refund_id text unique,
+  amount numeric(10,2) not null check (amount >= 0),
+  status text not null check (status in ('pending', 'processed', 'failed')),
+  created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now()
+);
 
-JHÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-JNÂ™›ÜÛXÞHYˆ^\ÝÈ[]™\žWØ\ÜÚYÛ›Y[×ÜÝY™—Ü™XYÛˆX›XË™[]™\žWØ\ÜÚYÛ›Y[ÎÂ˜Ü™X]HÛXÞH[]™\žWØ\ÜÚYÛ›Y[×ÜÝY™—Ü™XYÛˆX›XË™[]™\žWØ\ÜÚYÛ›Y[È›ÜˆÙ[XÝÈ]][XØ]Y\Ú[™È
-ˆ[]™\žWÝ\Ù\—ÚYH
-Ù[XÝ]]ZY
+create or replace function public.quickkart_touch_updated_at()
+returns trigger language plpgsql set search_path = public as $$
+begin
+  new.updated_at := now();
+  return new;
+end;
+$$;
 
-JHÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-HÜˆX›XËœ]ZXÚÚØ\ØÝ\ÝÛY\—ÛÝÛœ×ÛÜ™\ŠÜ™\—ÚY
-BŠNÂ‚™›ÜÛXÞHYˆ^\ÝÈ^[Y[Ü™Y[™×ÛÝÛ™\—Ü™XYÛˆX›XËœ^[Y[Ü™Y[™ÎÂ˜Ü™X]HÛXÞH^[Y[Ü™Y[™×ÛÝÛ™\—Ü™XYÛˆX›XËœ^[Y[Ü™Y[™È›ÜˆÙ[XÝÈ]][XØ]Y\Ú[™È
-ˆ^\ÝÈ
-Ù[XÝHœ›ÛHX›XË›Ü™\œÈÈÚ\™HËšYH^[Y[Ü™Y[™Ë›Ü™\—ÚY[™
-Ë\Ù\—ÚYH
-Ù[XÝ]]ZY
+create trigger profiles_touch_updated_at before update on public.profiles for each row execute function public.quickkart_touch_updated_at();
+create trigger products_touch_updated_at before update on public.products for each row execute function public.quickkart_touch_updated_at();
+create trigger addresses_touch_updated_at before update on public.addresses for each row execute function public.quickkart_touch_updated_at();
+create trigger store_settings_touch_updated_at before update on public.store_settings for each row execute function public.quickkart_touch_updated_at();
+create trigger orders_touch_updated_at before update on public.orders for each row execute function public.quickkart_touch_updated_at();
+create trigger payment_refunds_touch_updated_at before update on public.payment_refunds for each row execute function public.quickkart_touch_updated_at();
 
-JHÜˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-JJBŠNÂ‚‹KHœ›ÝÜÙ\ˆ\Ù\œÈØ[››Ý›Ü™ÙH›Û\ËÜ™\œË[™H][\Ë^[Y[]™[ËÜˆ™Y[™Ë‚œ™]›ÚÙH[ÛˆX›XËœ›Ùš[\Èœ›ÛH[›Û‹]][XØ]YÂ™Ü˜[Ù[XÝÛˆX›XËœ›Ùš[\ÈÈ]][XØ]YÂ™Ü˜[\]H
-[Û˜[YKÛ™JHÛˆX›XËœ›Ùš[\ÈÈ]][XØ]YÂœ™]›ÚÙH[ÛˆX›XË™[]™\žWÜÛÝËX›XË›Ü™\—ÜÝ]\×Ù]™[ËX›XË™[]™\žWØ\ÜÚYÛ›Y[ËX›XËœ^[Y[ÝÙXšÛÚ×Ù]™[ËX›XËœ^[Y[Ü™Y[™Èœ›ÛH[›Û‹]][XØ]YÂ™Ü˜[Ù[XÝÛˆX›XË™[]™\žWÜÛÝËX›XË™[]™\žWØ\ÜÚYÛ›Y[ÈÈ]][XØ]YÂ™Ü˜[Ù[XÝÛˆX›XË›Ü™\—ÜÝ]\×Ù]™[ËX›XËœ^[Y[Ü™Y[™ÈÈ]][XØ]YÂœ™]›ÚÙH[ÛˆX›XË›Ü™\œËX›XË›Ü™\—Ú][\Èœ›ÛH[›Û‹]][XØ]YÂ™Ü˜[Ù[XÝÛˆX›XË›Ü™\œËX›XË›Ü™\—Ú][\ÈÈ]][XØ]YÂœ™]›ÚÙH[ÛˆX›XËœ›ÙXÝÈœ›ÛH[›Û‹]][XØ]YÂ™Ü˜[Ù[XÝÛˆX›XËœ›ÙXÝÈÈ[›Û‹]][XØ]YÂ™Ü˜[[œÙ\\]K[]HÛˆX›XËœ›ÙXÝÈÈ]][XØ]YÂœ™]›ÚÙH[ÛˆX›XË˜Y™\ÜÙ\Èœ›ÛH[›Û‹]][XØ]YÂ™Ü˜[Ù[XÝ[œÙ\\]K[]HÛˆX›XË˜Y™\ÜÙ\ÈÈ]][XØ]YÂœ™]›ÚÙH[ÛˆX›XËœÝÜ™WÜÙ][™ÜÈœ›ÛH[›Û‹]][XØ]YÂ™Ü˜[Ù[XÝÛˆX›XËœÝÜ™WÜÙ][™ÜÈÈ[›Û‹]][XØ]YÂ™Ü˜[\]HÛˆX›XËœÝÜ™WÜÙ][™ÜÈÈ]][XØ]YÂ‚œ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØÜ™X]WÛÜ™\Š]ZYœÛÛ˜‹^
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØÜ™X]WÛÜ™\Š]ZYœÛÛ˜‹^
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø]XÚÜ˜^›Üœ^WÛÜ™\Š]ZY^
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø]XÚÜ˜^›Üœ^WÛÜ™\Š]ZY^
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ý™\šYžWÜ^[Y[
-]ZY^
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ý™\šYžWÜ^[Y[
-]ZY^
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØØ[˜Ù[ÛÜ™\Š]ZY^
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØØ[˜Ù[ÛÜ™\Š]ZY^
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ÜÙ]ÙY˜][ØY™\ÜÊ]ZY
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ÜÙ]ÙY˜][ØY™\ÜÊ]ZY
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØYZ[—ÜÙ]ÛÜ™\—ÜÝ]\Ê]ZY^]ZY
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØYZ[—ÜÙ]ÛÜ™\—ÜÝ]\Ê]ZY^]ZY
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ù[]™\žWÜÙ]ÛÜ™\—ÜÝ]\Ê]ZY^
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ù[]™\žWÜÙ]ÛÜ™\—ÜÝ]\Ê]ZY^
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø\ÜÚYÛ—Ù[]™\žJ]ZYÛX[[
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø\ÜÚYÛ—Ù[]™\žJ]ZYÛX[[
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØYZ[—ÜÝ[[X\žJ
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØYZ[—ÜÝ[[X\žJ
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ú\×Ù[]™\žJ]ZY
-Hœ›ÛHX›XË[›Û‹]][XØ]YÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ú\×ØYZ[Š
-HÈ[›Û‹]][XØ]YÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\ØÝ\ÝÛY\—ÛÝÛœ×ÛÜ™\Š]ZY
-KX›XËœ]ZXÚÚØ\ØÝ\ÝÛY\—ØØ[—ÝšY]×Ù[]™\žJ]ZY
-HÈ]][XØ]YÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø\WÝÙXšÛÚÊ^^^^šYÚ[
-Hœ›ÛHX›XË[›Û‹]][XØ]YÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø\WÝÙXšÛÚÊ^^^^šYÚ[
-HÈÙ\šXÙWÜ›ÛNÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ù^\™WÝ[œZYÛÜ™\œÊ
-Hœ›ÛHX›XË[›Û‹]][XØ]YÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ù^\™WÝ[œZYÛÜ™\œÊ
-HÈÙ\šXÙWÜ›ÛNÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ùš[˜[^™WÜ™Y[™
-]ZY^^
-Hœ›ÛHX›XË[›ÛŽÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ùš[˜[^™WÜ™Y[™
-]ZY^^
-HÈ]][XØ]YÙ\šXÙWÜ›ÛNÂœ™]›ÚÙH[Ûˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø›ÛÝÝ˜\ØYZ[Š^
-Hœ›ÛHX›XË[›Û‹]][XØ]YÂ™Ü˜[^XÝ]HÛˆ[˜Ý[ÛˆX›XËœ]ZXÚÚØ\Ø›ÛÝÝ˜\ØYZ[Š^
-HÈÜÝÜ™\ËÝ\X˜\ÙWØYZ[ŽÂ‚‹KHX›\ÚÜ™\ˆÚ[™Ù\È›Üˆ]][XØ]Y™X[[YHÝXœØÜšX™\œÈ
-“ÈÝ[\Y\ÊK‚™È		™YÚ[‚ˆ[\ˆX›XØ][ÛˆÝ\X˜\ÙWÜ™X[[YHYX›HX›XË›Ü™\œÎÂ™^Ù\[ÛˆÚ[ˆ\XØ]WÛØš™XÝ[ˆ[ÈÚ[ˆ[™Yš[™YÛØš™XÝ[ˆ[Â™[™		Â™È		™YÚ[‚ˆ[\ˆX›XØ][ÛˆÝ\X˜\ÙWÜ™X[[YHYX›HX›XË›Ü™\—ÜÝ]\×Ù]™[ÎÂ™^Ù\[ÛˆÚ[ˆ\XØ]WÛØš™XÝ[ˆ[ÈÚ[ˆ[™Yš[™YÛØš™XÝ[ˆ[Â™[™		Â
+create or replace function public.quickkart_create_profile()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  insert into public.profiles (id, full_name, phone)
+  values (
+    new.id,
+    coalesce(nullif(trim(new.raw_user_meta_data ->> 'full_name'), ''), split_part(new.email, '@', 1)),
+    nullif(trim(new.raw_user_meta_data ->> 'phone'), '')
+  ) on conflict (id) do nothing;
+  return new;
+end;
+$$;
+
+drop trigger if exists quickkart_auth_user_created on auth.users;
+create trigger quickkart_auth_user_created after insert on auth.users for each row execute function public.quickkart_create_profile();
+
+create or replace function public.quickkart_is_admin()
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.profiles p where p.id = auth.uid() and p.role = 'admin');
+$$;
+
+create or replace function public.quickkart_is_delivery(p_user_id uuid default auth.uid())
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.delivery_slots d where d.user_id = p_user_id);
+$$;
+
+create or replace function public.quickkart_customer_owns_order(p_order_id uuid)
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.orders o where o.id = p_order_id and o.user_id = auth.uid());
+$$;
+
+create or replace function public.quickkart_customer_can_view_delivery(p_delivery_user_id uuid)
+returns boolean language sql stable security definer set search_path = public as $$
+  select exists (select 1 from public.delivery_assignments d join public.orders o on o.id = d.order_id
+    where d.delivery_user_id = p_delivery_user_id and o.user_id = auth.uid());
+$$;
+
+create or replace function public.quickkart_write_order_event()
+returns trigger language plpgsql security definer set search_path = public as $$
+begin
+  if tg_op = 'INSERT' then
+    insert into public.order_status_events (order_id, status, actor_user_id, note)
+    values (new.id, new.order_status, auth.uid(), 'Order created');
+  elsif old.order_status is distinct from new.order_status then
+    insert into public.order_status_events (order_id, status, actor_user_id)
+    values (new.id, new.order_status, auth.uid());
+  end if;
+  return new;
+end;
+$$;
+create trigger orders_write_status_event after insert or update of order_status on public.orders for each row execute function public.quickkart_write_order_event();
+
+create or replace function public.quickkart_expire_unpaid_orders()
+returns integer language plpgsql security definer set search_path = public as $$
+declare v_order public.orders%rowtype; v_count integer := 0;
+begin
+  for v_order in select * from public.orders
+    where payment_method = 'UPI' and order_status = 'pending' and payment_status in ('pending','failed')
+      and expires_at is not null and expires_at <= now()
+    order by expires_at for update skip locked
+  loop
+    update public.products p set stock_quantity = p.stock_quantity + oi.quantity
+      from public.order_items oi where oi.order_id = v_order.id and oi.product_id = p.id;
+    update public.orders set order_status = 'cancelled', payment_status = 'failed', cancelled_reason = 'Unpaid checkout expired'
+      where id = v_order.id;
+    v_count := v_count + 1;
+  end loop;
+  return v_count;
+end;
+$$;
+
+create or replace function public.quickkart_create_order(
+  p_address_id uuid,
+  p_items jsonb,
+  p_payment_method text
+)
+returns table (
+  id uuid,
+  order_number text,
+  subtotal numeric,
+  delivery_fee numeric,
+  total_amount numeric,
+  payment_method text,
+  estimated_delivery_min integer,
+  estimated_delivery_max integer
+)
+language plpgsql security definer set search_path = public as $$
+declare
+  v_user_id uuid := auth.uid();
+  v_address public.addresses%rowtype;
+  v_profile public.profiles%rowtype;
+  v_settings public.store_settings%rowtype;
+  v_product public.products%rowtype;
+  v_item jsonb;
+  v_product_id bigint;
+  v_quantity integer;
+  v_subtotal numeric(10,2) := 0;
+  v_delivery_fee numeric(10,2) := 0;
+  v_total numeric(10,2);
+  v_order_id uuid;
+  v_order_number text;
+  v_min integer;
+  v_max integer;
+  v_expires_at timestamptz;
+  v_payment_method text := upper(trim(p_payment_method));
+  v_item_count integer;
+begin
+  if v_user_id is null then raise exception 'Authentication required' using errcode = '28000'; end if;
+  if v_payment_method not in ('COD', 'UPI') then raise exception 'Unsupported payment method'; end if;
+  if jsonb_typeof(p_items) <> 'array' then raise exception 'Cart must be a list of products'; end if;
+  v_item_count := jsonb_array_length(p_items);
+  if v_item_count < 1 or v_item_count > 80 then raise exception 'Cart item count is invalid'; end if;
+  if (select count(distinct value ->> 'product_id') from jsonb_array_elements(p_items)) <> v_item_count then
+    raise exception 'Cart contains duplicate products';
+  end if;
+  perform public.quickkart_expire_unpaid_orders();
+
+  select * into v_address from public.addresses where addresses.id = p_address_id and addresses.user_id = v_user_id for share;
+  if not found then raise exception 'Select a saved delivery address'; end if;
+  select * into v_profile from public.profiles where profiles.id = v_user_id;
+  select * into v_settings from public.store_settings where singleton = true;
+  v_min := v_settings.estimate_min_minutes;
+  v_max := v_settings.estimate_max_minutes;
+  v_expires_at := case when v_payment_method = 'UPI' then now() + interval '20 minutes' else null end;
+
+  -- Lock products in a deterministic order. Concurrent checkouts cannot oversell stock.
+  for v_item in
+    select value from jsonb_array_elements(p_items) order by (value ->> 'product_id')::bigint
+  loop
+    begin
+      v_product_id := (v_item ->> 'product_id')::bigint;
+      v_quantity := (v_item ->> 'quantity')::integer;
+    exception when others then
+      raise exception 'Cart contains an invalid product or quantity';
+    end;
+    if v_quantity < 1 or v_quantity > 50 then raise exception 'Product quantity is invalid'; end if;
+    select * into v_product from public.products where products.id = v_product_id and is_active for update;
+    if not found then raise exception 'A product is no longer available'; end if;
+    if v_product.stock_quantity < v_quantity then raise exception 'Not enough stock for %', v_product.name; end if;
+    v_subtotal := v_subtotal + (v_product.price * v_quantity);
+  end loop;
+
+  v_delivery_fee := case when v_subtotal >= v_settings.free_delivery_threshold then 0 else v_settings.delivery_fee end;
+  v_total := v_subtotal + v_delivery_fee;
+  v_order_number := 'QK-' || to_char(now() at time zone 'UTC', 'YYYYMMDD') || '-' || lpad(nextval('public.quickkart_order_number_seq')::text, 6, '0');
+
+  insert into public.orders (
+    user_id, order_number, address_id, delivery_name, delivery_phone, address_label,
+    address_line, landmark, city, state, pincode, latitude, longitude,
+    subtotal, delivery_fee, total_amount, payment_method, payment_status,
+    payment_provider, order_status, estimated_delivery_min, estimated_delivery_max,
+    estimated_delivery_at, expires_at
+  ) values (
+    v_user_id, v_order_number, v_address.id, v_profile.full_name, v_profile.phone, v_address.label,
+    v_address.address_line, v_address.landmark, v_address.city, v_address.state, v_address.pincode,
+    v_address.latitude, v_address.longitude, v_subtotal, v_delivery_fee, v_total,
+    v_payment_method, 'pending', case when v_payment_method = 'UPI' then 'razorpay' else 'COD' end,
+    case when v_payment_method = 'COD' then 'confirmed' else 'pending' end,
+    v_min, v_max, now() + make_interval(mins => v_max), v_expires_at
+  ) returning orders.id, orders.order_number into v_order_id, v_order_number;
+
+  for v_item in select value from jsonb_array_elements(p_items) loop
+    v_product_id := (v_item ->> 'product_id')::bigint;
+    v_quantity := (v_item ->> 'quantity')::integer;
+    select * into v_product from public.products where products.id = v_product_id;
+    insert into public.order_items (order_id, product_id, product_name, product_category, price, quantity, unit, line_total)
+    values (v_order_id, v_product.id, v_product.name, v_product.category, v_product.price, v_quantity, v_product.unit, v_product.price * v_quantity);
+    update public.products set stock_quantity = stock_quantity - v_quantity where products.id = v_product_id;
+  end loop;
+
+  return query select v_order_id, v_order_number, v_subtotal, v_delivery_fee, v_total, v_payment_method, v_min, v_max;
+end;
+$$;
+
+create or replace function public.quickkart_attach_razorpay_order(p_order_id uuid, p_provider_order_id text)
+returns table (id uuid, order_number text, total_amount numeric)
+language plpgsql security definer set search_path = public as $$
+declare v_order public.orders%rowtype;
+begin
+  if auth.uid() is null then raise exception 'Authentication required' using errcode = '28000'; end if;
+  if length(trim(p_provider_order_id)) < 8 then raise exception 'Invalid payment order'; end if;
+  select * into v_order from public.orders where orders.id = p_order_id and user_id = auth.uid() for update;
+  if not found then raise exception 'Order not found'; end if;
+  if v_order.payment_method <> 'UPI' or v_order.order_status <> 'pending' then raise exception 'Order is not awaiting online payment'; end if;
+  if v_order.payment_provider_order_id is not null and v_order.payment_provider_order_id <> p_provider_order_id then raise exception 'Payment order already attached'; end if;
+  update public.orders set payment_provider_order_id = p_provider_order_id where orders.id = p_order_id;
+  return query select v_order.id, v_order.order_number, v_order.total_amount;
+end;
+$$;
+
+create or replace function public.quickkart_verify_payment(p_order_id uuid, p_payment_id text)
+returns table (id uuid, order_number text, order_status text, payment_status text)
+language plpgsql security definer set search_path = public as $$
+declare v_order public.orders%rowtype;
+begin
+  if auth.uid() is null then raise exception 'Authentication required' using errcode = '28000'; end if;
+  select * into v_order from public.orders where orders.id = p_order_id and user_id = auth.uid() for update;
+  if not found then raise exception 'Order not found'; end if;
+  if v_order.payment_status = 'paid' and v_order.payment_id = p_payment_id then
+    return query select v_order.id, v_order.order_number, v_order.order_status, v_order.payment_status; return;
+  end if;
+  if v_order.payment_method <> 'UPI' or v_order.payment_status not in ('pending','failed') or v_order.order_status <> 'pending' or v_order.expires_at <= now() then raise exception 'Payment is not awaiting verification'; end if;
+  update public.orders set payment_id = p_payment_id, payment_status = 'paid', order_status = 'confirmed'
+  where orders.id = p_order_id returning * into v_order;
+  return query select v_order.id, v_order.order_number, v_order.order_status, v_order.payment_status;
+end;
+$$;
+
+create or replace function public.quickkart_cancel_order(p_order_id uuid, p_reason text default 'Cancelled by customer')
+returns table (id uuid, order_number text, was_paid boolean, payment_id text, total_amount numeric)
+language plpgsql security definer set search_path = public as $$
+declare v_order public.orders%rowtype; v_is_admin boolean;
+begin
+  if auth.uid() is null then raise exception 'Authentication required' using errcode = '28000'; end if;
+  v_is_admin := public.quickkart_is_admin();
+  select * into v_order from public.orders where orders.id = p_order_id and (user_id = auth.uid() or v_is_admin) for update;
+  if not found then raise exception 'Order not found'; end if;
+  if v_order.order_status in ('out_for_delivery', 'delivered', 'cancelled') then raise exception 'This order can no longer be cancelled'; end if;
+  update public.products p set stock_quantity = p.stock_quantity + oi.quantity
+  from public.order_items oi where oi.order_id = v_order.id and oi.product_id = p.id;
+  update public.orders set order_status = 'cancelled', cancelled_reason = left(trim(coalesce(p_reason, 'Cancelled by customer')), 300),
+    payment_status = case when payment_status = 'paid' then 'refund_pending' else payment_status end
+  where orders.id = v_order.id returning * into v_order;
+  if v_order.payment_status = 'refund_pending' then
+    insert into public.payment_refunds (order_id, amount, status) values (v_order.id, v_order.total_amount, 'pending')
+    on conflict do nothing;
+  end if;
+  return query select v_order.id, v_order.order_number, v_order.payment_id is not null, v_order.payment_id, v_order.total_amount;
+end;
+$$;
+
+create or replace function public.quickkart_set_default_address(p_address_id uuid)
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then raise exception 'Authentication required' using errcode = '28000'; end if;
+  if not exists (select 1 from public.addresses where id = p_address_id and user_id = auth.uid()) then raise exception 'Address not found'; end if;
+  update public.addresses set is_default = false where user_id = auth.uid() and is_default;
+  update public.addresses set is_default = true where id = p_address_id and user_id = auth.uid();
+end;
+$$;
+
+create or replace function public.quickkart_admin_set_order_status(
+  p_order_id uuid,
+  p_status text,
+  p_delivery_user_id uuid default null
+)
+returns public.orders
+language plpgsql security definer set search_path = public as $$
+declare v_order public.orders%rowtype;
+begin
+  if not public.quickkart_is_admin() then raise exception 'Administrator access required' using errcode = '42501'; end if;
+  if p_status not in ('confirmed', 'processing', 'out_for_delivery', 'delivered') then raise exception 'Unsupported order status'; end if;
+  select * into v_order from public.orders where orders.id = p_order_id for update;
+  if not found then raise exception 'Order not found'; end if;
+  if v_order.order_status in ('delivered', 'cancelled') then raise exception 'This order is already closed'; end if;
+  if p_status = 'confirmed' and not (v_order.order_status = 'pending' and v_order.payment_status = 'paid') then raise exception 'Only a paid online order can be confirmed from pending'; end if;
+  if p_status = 'processing' and v_order.order_status <> 'confirmed' then raise exception 'Confirm the order before packing it'; end if;
+  if p_status = 'out_for_delivery' then
+    if v_order.order_status not in ('confirmed', 'processing') then raise exception 'Confirm and pack the order before dispatch'; end if;
+    if p_delivery_user_id is null or not public.quickkart_is_delivery(p_delivery_user_id) then raise exception 'Assign one of the active delivery accounts first'; end if;
+    insert into public.delivery_assignments (order_id, delivery_user_id, assigned_by)
+    values (p_order_id, p_delivery_user_id, auth.uid())
+    on conflict (order_id) do update set delivery_user_id = excluded.delivery_user_id, assigned_by = excluded.assigned_by;
+  end if;
+  if p_status = 'delivered' and v_order.order_status <> 'out_for_delivery' then raise exception 'Order must be out for delivery first'; end if;
+  update public.orders set order_status = p_status,
+    payment_status = case when p_status = 'delivered' and payment_method = 'COD' then 'paid' else payment_status end
+  where orders.id = p_order_id returning * into v_order;
+  return v_order;
+end;
+$$;
+
+create or replace function public.quickkart_delivery_set_order_status(p_order_id uuid, p_status text)
+returns public.orders
+language plpgsql security definer set search_path = public as $$
+declare v_order public.orders%rowtype;
+begin
+  if not public.quickkart_is_delivery(auth.uid()) then raise exception 'Delivery account required' using errcode = '42501'; end if;
+  if p_status <> 'delivered' then raise exception 'Delivery staff can only mark an active delivery complete'; end if;
+  select o.* into v_order from public.orders o join public.delivery_assignments d on d.order_id = o.id
+    where o.id = p_order_id and d.delivery_user_id = auth.uid() for update of o;
+  if not found then raise exception 'Assigned order not found'; end if;
+  if v_order.order_status = 'delivered' then return v_order; end if;
+  if v_order.order_status <> 'out_for_delivery' then raise exception 'Order is not out for delivery'; end if;
+  update public.orders set order_status = 'delivered',
+    payment_status = case when payment_method = 'COD' then 'paid' else payment_status end
+  where orders.id = p_order_id returning * into v_order;
+  return v_order;
+end;
+$$;
+
+create or replace function public.quickkart_assign_delivery(p_user_id uuid, p_slot smallint default null)
+returns void language plpgsql security definer set search_path = public as $$
+declare v_slot smallint;
+begin
+  if not public.quickkart_is_admin() then raise exception 'Administrator access required' using errcode = '42501'; end if;
+  if p_slot is null then
+    delete from public.delivery_slots where user_id = p_user_id;
+    update public.profiles set role = 'customer' where id = p_user_id and role = 'delivery';
+    return;
+  end if;
+  if p_slot not in (1,2) then raise exception 'Delivery slot must be 1 or 2'; end if;
+  perform 1 from public.profiles where id = p_user_id for update;
+  if not found then raise exception 'User not found'; end if;
+  delete from public.delivery_slots where user_id = p_user_id and slot <> p_slot;
+  insert into public.delivery_slots (slot, user_id) values (p_slot, p_user_id)
+  on conflict (slot) do update set user_id = excluded.user_id, assigned_at = now();
+  update public.profiles set role = 'customer' where role = 'delivery' and id not in (select user_id from public.delivery_slots);
+  update public.profiles set role = 'delivery' where id = p_user_id;
+end;
+$$;
+
+create or replace function public.quickkart_admin_summary()
+returns table (
+  total_orders bigint, today_orders bigint, today_sales numeric, week_sales numeric, month_sales numeric,
+  pending_orders bigint, active_deliveries bigint, delivered_orders bigint, cancelled_orders bigint, low_stock_products bigint
+)
+language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.quickkart_is_admin() then raise exception 'Administrator access required' using errcode = '42501'; end if;
+  return query select
+    count(*)::bigint,
+    count(*) filter (where o.created_at >= date_trunc('day', now()))::bigint,
+    coalesce(sum(o.total_amount) filter (where o.created_at >= date_trunc('day', now()) and o.payment_status = 'paid'),0),
+    coalesce(sum(o.total_amount) filter (where o.created_at >= now() - interval '7 days' and o.payment_status = 'paid'),0),
+    coalesce(sum(o.total_amount) filter (where o.created_at >= date_trunc('month', now()) and o.payment_status = 'paid'),0),
+    count(*) filter (where o.order_status in ('pending','confirmed'))::bigint,
+    count(*) filter (where o.order_status = 'out_for_delivery')::bigint,
+    count(*) filter (where o.order_status = 'delivered')::bigint,
+    count(*) filter (where o.order_status = 'cancelled')::bigint,
+    (select count(*) from public.products p where p.is_active and p.stock_quantity <= p.low_stock_threshold)::bigint
+  from public.orders o;
+end;
+$$;
+
+create or replace function public.quickkart_apply_webhook(
+  p_event_id text,
+  p_event_type text,
+  p_provider_order_id text,
+  p_payment_id text,
+  p_amount_paise bigint
+)
+returns boolean language plpgsql security definer set search_path = public as $$
+declare v_order public.orders%rowtype;
+begin
+  insert into public.payment_webhook_events (event_id, event_type) values (p_event_id, p_event_type)
+  on conflict (event_id) do nothing;
+  if not found then return true; end if;
+  perform public.quickkart_expire_unpaid_orders();
+  select * into v_order from public.orders where payment_provider_order_id = p_provider_order_id for update;
+  if not found then raise exception 'Webhook order not found'; end if;
+  if p_event_type = 'payment.captured' then
+    if p_amount_paise <> round(v_order.total_amount * 100)::bigint then raise exception 'Webhook amount mismatch'; end if;
+    if v_order.order_status = 'cancelled' then
+      update public.orders set payment_status = 'refund_pending', payment_id = p_payment_id where id = v_order.id;
+      insert into public.payment_refunds (order_id, amount, status) values (v_order.id, v_order.total_amount, 'pending') on conflict do nothing;
+    elsif v_order.payment_status in ('pending','failed') then
+      update public.orders set payment_status = 'paid', payment_id = p_payment_id,
+        order_status = case when order_status = 'pending' then 'confirmed' else order_status end where id = v_order.id;
+    end if;
+  elsif p_event_type = 'payment.failed' and v_order.payment_status = 'pending' then
+    update public.orders set payment_status = 'failed' where id = v_order.id;
+  elsif p_event_type = 'refund.processed' then
+    update public.orders set payment_status = 'refunded' where id = v_order.id and payment_status = 'refund_pending';
+    update public.payment_refunds set status = 'processed', provider_refund_id = p_payment_id
+      where order_id = v_order.id and status = 'pending';
+  elsif p_event_type = 'refund.failed' then
+    update public.payment_refunds set status = 'failed', provider_refund_id = p_payment_id
+      where order_id = v_order.id and status in ('pending','failed');
+  end if;
+  return true;
+end;
+$$;
+
+create or replace function public.quickkart_finalize_refund(p_order_id uuid, p_provider_refund_id text, p_refund_status text default 'processed')
+returns void language plpgsql security definer set search_path = public as $$
+begin
+  if p_refund_status not in ('pending','processed','failed') then raise exception 'Invalid refund status'; end if;
+  if auth.uid() is not null and not public.quickkart_is_admin() then raise exception 'Administrator access required' using errcode = '42501'; end if;
+  if p_refund_status = 'processed' then
+    update public.orders set payment_status = 'refunded' where id = p_order_id and payment_status = 'refund_pending';
+  end if;
+  update public.payment_refunds set provider_refund_id = p_provider_refund_id, status = p_refund_status
+    where order_id = p_order_id and status = 'pending';
+  if not found then
+    insert into public.payment_refunds (order_id, provider_refund_id, amount, status)
+    select o.id, p_provider_refund_id, o.total_amount, p_refund_status from public.orders o where o.id = p_order_id
+    on conflict (provider_refund_id) do update set status = excluded.status;
+  end if;
+end;
+$$;
+
+create or replace function public.quickkart_bootstrap_admin(p_email text)
+returns uuid language plpgsql security definer set search_path = public as $$
+declare v_user_id uuid;
+begin
+  if session_user not in ('postgres', 'supabase_admin') then raise exception 'Run this function from the Supabase SQL Editor'; end if;
+  if exists (select 1 from public.profiles where role = 'admin') then raise exception 'An administrator is already configured'; end if;
+  select id into v_user_id from auth.users where lower(email) = lower(trim(p_email));
+  if v_user_id is null then raise exception 'Create and confirm the owner account first'; end if;
+  update public.profiles set role = 'admin' where id = v_user_id;
+  return v_user_id;
+end;
+$$;
+
+alter table public.profiles enable row level security;
+alter table public.delivery_slots enable row level security;
+alter table public.products enable row level security;
+alter table public.addresses enable row level security;
+alter table public.store_settings enable row level security;
+alter table public.orders enable row level security;
+alter table public.order_items enable row level security;
+alter table public.order_status_events enable row level security;
+alter table public.delivery_assignments enable row level security;
+alter table public.payment_webhook_events enable row level security;
+alter table public.payment_refunds enable row level security;
+
+drop policy if exists profiles_read_self_or_admin on public.profiles;
+create policy profiles_read_self_or_admin on public.profiles for select to authenticated using (
+  id = (select auth.uid()) or public.quickkart_is_admin() or public.quickkart_customer_can_view_delivery(id)
+);
+drop policy if exists profiles_update_self on public.profiles;
+create policy profiles_update_self on public.profiles for update to authenticated using (id = (select auth.uid())) with check (id = (select auth.uid()));
+
+drop policy if exists products_public_read on public.products;
+create policy products_public_read on public.products for select to anon, authenticated using (is_active or public.quickkart_is_admin());
+drop policy if exists products_admin_write on public.products;
+create policy products_admin_write on public.products for all to authenticated using (public.quickkart_is_admin()) with check (public.quickkart_is_admin());
+
+drop policy if exists addresses_owner_all on public.addresses;
+create policy addresses_owner_all on public.addresses for all to authenticated using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
+
+drop policy if exists settings_public_read on public.store_settings;
+create policy settings_public_read on public.store_settings for select to anon, authenticated using (true);
+drop policy if exists settings_admin_write on public.store_settings;
+create policy settings_admin_write on public.store_settings for update to authenticated using (public.quickkart_is_admin()) with check (public.quickkart_is_admin());
+
+drop policy if exists orders_customer_admin_delivery_read on public.orders;
+create policy orders_customer_admin_delivery_read on public.orders for select to authenticated
+using (user_id = (select auth.uid()) or public.quickkart_is_admin() or exists (
+  select 1 from public.delivery_assignments d where d.order_id = orders.id and d.delivery_user_id = (select auth.uid())
+));
+
+drop policy if exists order_items_accessible_read on public.order_items;
+create policy order_items_accessible_read on public.order_items for select to authenticated using (
+  exists (select 1 from public.orders o where o.id = order_items.order_id and
+    (o.user_id = (select auth.uid()) or public.quickkart_is_admin() or exists (
+      select 1 from public.delivery_assignments d where d.order_id = o.id and d.delivery_user_id = (select auth.uid())
+    )))
+);
+
+drop policy if exists order_events_accessible_read on public.order_status_events;
+create policy order_events_accessible_read on public.order_status_events for select to authenticated using (
+  exists (select 1 from public.orders o where o.id = order_status_events.order_id and
+    (o.user_id = (select auth.uid()) or public.quickkart_is_admin() or exists (
+      select 1 from public.delivery_assignments d where d.order_id = o.id and d.delivery_user_id = (select auth.uid())
+    )))
+);
+
+drop policy if exists delivery_slots_admin_or_self_read on public.delivery_slots;
+create policy delivery_slots_admin_or_self_read on public.delivery_slots for select to authenticated using (user_id = (select auth.uid()) or public.quickkart_is_admin());
+drop policy if exists delivery_assignments_staff_read on public.delivery_assignments;
+create policy delivery_assignments_staff_read on public.delivery_assignments for select to authenticated using (
+  delivery_user_id = (select auth.uid()) or public.quickkart_is_admin() or public.quickkart_customer_owns_order(order_id)
+);
+
+drop policy if exists payment_refunds_owner_read on public.payment_refunds;
+create policy payment_refunds_owner_read on public.payment_refunds for select to authenticated using (
+  exists (select 1 from public.orders o where o.id = payment_refunds.order_id and (o.user_id = (select auth.uid()) or public.quickkart_is_admin()))
+);
+
+-- Browser users cannot forge roles, orders, line items, payment events, or refunds.
+revoke all on public.profiles from anon, authenticated;
+grant select on public.profiles to authenticated;
+grant update (full_name, phone) on public.profiles to authenticated;
+revoke all on public.delivery_slots, public.order_status_events, public.delivery_assignments, public.payment_webhook_events, public.payment_refunds from anon, authenticated;
+grant select on public.delivery_slots, public.delivery_assignments to authenticated;
+grant select on public.order_status_events, public.payment_refunds to authenticated;
+revoke all on public.orders, public.order_items from anon, authenticated;
+grant select on public.orders, public.order_items to authenticated;
+revoke all on public.products from anon, authenticated;
+grant select on public.products to anon, authenticated;
+grant insert, update, delete on public.products to authenticated;
+revoke all on public.addresses from anon, authenticated;
+grant select, insert, update, delete on public.addresses to authenticated;
+revoke all on public.store_settings from anon, authenticated;
+grant select on public.store_settings to anon, authenticated;
+grant update on public.store_settings to authenticated;
+
+revoke all on function public.quickkart_create_order(uuid,jsonb,text) from public, anon;
+grant execute on function public.quickkart_create_order(uuid,jsonb,text) to authenticated;
+revoke all on function public.quickkart_attach_razorpay_order(uuid,text) from public, anon;
+grant execute on function public.quickkart_attach_razorpay_order(uuid,text) to authenticated;
+revoke all on function public.quickkart_verify_payment(uuid,text) from public, anon;
+grant execute on function public.quickkart_verify_payment(uuid,text) to authenticated;
+revoke all on function public.quickkart_cancel_order(uuid,text) from public, anon;
+grant execute on function public.quickkart_cancel_order(uuid,text) to authenticated;
+revoke all on function public.quickkart_set_default_address(uuid) from public, anon;
+grant execute on function public.quickkart_set_default_address(uuid) to authenticated;
+revoke all on function public.quickkart_admin_set_order_status(uuid,text,uuid) from public, anon;
+grant execute on function public.quickkart_admin_set_order_status(uuid,text,uuid) to authenticated;
+revoke all on function public.quickkart_delivery_set_order_status(uuid,text) from public, anon;
+grant execute on function public.quickkart_delivery_set_order_status(uuid,text) to authenticated;
+revoke all on function public.quickkart_assign_delivery(uuid,smallint) from public, anon;
+grant execute on function public.quickkart_assign_delivery(uuid,smallint) to authenticated;
+revoke all on function public.quickkart_admin_summary() from public, anon;
+grant execute on function public.quickkart_admin_summary() to authenticated;
+revoke all on function public.quickkart_is_delivery(uuid) from public, anon, authenticated;
+grant execute on function public.quickkart_is_admin() to anon, authenticated;
+grant execute on function public.quickkart_customer_owns_order(uuid), public.quickkart_customer_can_view_delivery(uuid) to authenticated;
+revoke all on function public.quickkart_apply_webhook(text,text,text,text,bigint) from public, anon, authenticated;
+grant execute on function public.quickkart_apply_webhook(text,text,text,text,bigint) to service_role;
+revoke all on function public.quickkart_expire_unpaid_orders() from public, anon, authenticated;
+grant execute on function public.quickkart_expire_unpaid_orders() to service_role;
+revoke all on function public.quickkart_finalize_refund(uuid,text,text) from public, anon;
+grant execute on function public.quickkart_finalize_refund(uuid,text,text) to authenticated, service_role;
+revoke all on function public.quickkart_bootstrap_admin(text) from public, anon, authenticated;
+grant execute on function public.quickkart_bootstrap_admin(text) to postgres, supabase_admin;
+
+-- Publish order changes for authenticated Realtime subscribers (RLS still applies).
+do $$ begin
+  alter publication supabase_realtime add table public.orders;
+exception when duplicate_object then null; when undefined_object then null;
+end $$;
+do $$ begin
+  alter publication supabase_realtime add table public.order_status_events;
+exception when duplicate_object then null; when undefined_object then null;
+end $$;
