@@ -94,7 +94,7 @@ export function LoginForm() {
         const signInMessage = signInError.message.toLowerCase();
         setTone("error");
         if (signInMessage.includes("email not confirmed")) {
-          setMessage("This account still requires email confirmation in Supabase. Please contact QuickKart support so we can finish setting up sign-in.");
+          setMessage("This email belongs to an older QuickKart account that still needs one-time activation. New accounts created now sign in immediately. Sign in after activation, or use another email to create a new account.");
         } else if (signInMessage.includes("invalid login credentials")) {
           setMessage("This email already has a QuickKart account. Sign in with that account or reset its password.");
         } else {
@@ -107,7 +107,12 @@ export function LoginForm() {
       }
     } catch (error) {
       setTone("error");
-      setMessage(errorMessage(error, mode === "login" ? "We couldn’t sign you in. Check your details and try again." : "We couldn’t create your account. Check your details and try again."));
+      const authMessage = error instanceof Error ? error.message.toLowerCase() : "";
+      if (mode === "register" && authMessage.includes("user already registered")) {
+        setMessage("This email already has a QuickKart account. Sign in with it or reset its password.");
+      } else {
+        setMessage(errorMessage(error, mode === "login" ? "We couldn’t sign you in. Check your details and try again." : "We couldn’t create your account. Check your details and try again."));
+      }
     } finally {
       setBusy(false);
     }
