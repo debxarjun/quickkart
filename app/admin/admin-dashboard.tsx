@@ -28,8 +28,15 @@ export function AdminDashboard({ summary, initialOrders, initialProducts, staff,
       const response = await fetch(`/api/admin/orders/${order.id}`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ status, deliveryUserId: assignments[order.id] || null }) });
       const data = await response.json() as { error?: string; order?: Order; refundStatus?: string };
       if (!response.ok && response.status !== 202) throw new Error(data.error ?? "Order update failed.");
-      setOrders((current) => current.map((item) => item.id === order.id ? { ...item, order_status: status as Order["order_status"], payment_status: data.refundStatus === "processed" ? "refunded" : item.payment_status } : item));
-      setNotice(status === "cancelled" ? "Order cancelled. Inventory and any eligible refund have been updated." : "Order status updated.");
+      setOrders((current) => current.map((item) => item.id === order.id ? {
+        ...item,
+        ...(data.order ?? {}),
+        order_status: status as Order["order_status"],
+        payment_status: data.refundStatus === "processed" ? "refunded" : data.refundStatus ? "refund_pending" : data.order?.payment_status ?? item.payment_status,
+      } : item));
+      setNotice(status === "cancelled"
+        ? data.refundStatus && data.refundStatus !== "processed" ? "Order cancelled. The customer’s refund is pending reconciliation." : "Order cancelled and reserved stock released."
+        : "Order status updated.");
       setNoticeTone("success");
     } catch (error) { setNotice(errorMessage(error)); setNoticeTone("error"); }
     finally { setBusy(false); }

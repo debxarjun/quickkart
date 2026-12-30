@@ -13,13 +13,21 @@ export function OrderList({ orders, products }: { orders: { order: Order; items:
   const [notice, setNotice] = useState("");
   const reorder = (items: OrderItem[]) => {
     let added = 0;
+    let adjusted = false;
     for (const item of items) {
       const productId = item.product_id == null ? "" : String(item.product_id);
-      if (!productId || !products.some((product) => product.id === productId && product.stock_quantity > 0)) continue;
-      setQuantity(productId, (cart[productId] ?? 0) + item.quantity);
+      const product = products.find((candidate) => candidate.id === productId);
+      if (!product || product.stock_quantity < 1) continue;
+      const existingQuantity = cart[productId] ?? 0;
+      const quantityToAdd = Math.min(item.quantity, Math.max(0, product.stock_quantity - existingQuantity), 50 - existingQuantity);
+      if (quantityToAdd < item.quantity) adjusted = true;
+      if (quantityToAdd < 1) continue;
+      setQuantity(productId, existingQuantity + quantityToAdd);
       added += 1;
     }
-    if (added) router.push("/cart");
+    if (added) {
+      router.push(adjusted ? "/cart?stock-adjusted=1" : "/cart");
+    }
     else setNotice("Those products aren’t available right now.");
   };
   if (!orders.length) return <div className="cart-empty"><span aria-hidden="true">🧺</span><h2>Your order story starts here</h2><p>Your future favourites will show up on this page.</p><Link className="button button-primary" href="/">Shop groceries</Link></div>;

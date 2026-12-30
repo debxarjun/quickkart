@@ -48,7 +48,9 @@ function subscribe(listener: () => void) {
   listeners.add(listener);
   if (typeof window !== "undefined" && !initialized) {
     initialized = true;
-    snapshot = { cart: parseCart(window.localStorage.getItem(CART_KEY)), loaded: true };
+    let stored: string | null = null;
+    try { stored = window.localStorage.getItem(CART_KEY); } catch { /* The in-memory basket still works when storage is blocked. */ }
+    snapshot = { cart: parseCart(stored), loaded: true };
     queueMicrotask(notify);
   }
   const onStorage = (event: StorageEvent) => {
@@ -65,10 +67,12 @@ function updateCart(update: (current: CartMap) => CartMap) {
   if (typeof window === "undefined") return;
   if (!initialized) {
     initialized = true;
-    snapshot = { cart: parseCart(window.localStorage.getItem(CART_KEY)), loaded: true };
+    let stored: string | null = null;
+    try { stored = window.localStorage.getItem(CART_KEY); } catch { /* The in-memory basket still works when storage is blocked. */ }
+    snapshot = { cart: parseCart(stored), loaded: true };
   }
   snapshot = { cart: update(snapshot.cart), loaded: true };
-  window.localStorage.setItem(CART_KEY, JSON.stringify(snapshot.cart));
+  try { window.localStorage.setItem(CART_KEY, JSON.stringify(snapshot.cart)); } catch { /* Keep the basket usable for this tab when storage is full or blocked. */ }
   notify();
 }
 
