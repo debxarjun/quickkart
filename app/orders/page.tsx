@@ -9,12 +9,14 @@ export const dynamic = "force-dynamic";
 
 export default async function OrdersPage() {
   const { supabase, user } = await requireUser();
-  const [{ data: rows }, products] = await Promise.all([
+  const [{ data: rows, error: ordersError }, products] = await Promise.all([
     supabase.from("orders").select("*").eq("user_id", user.id).order("created_at", { ascending: false }).limit(100),
     getCatalogProducts(),
   ]);
+  if (ordersError) throw ordersError;
   const orders = (rows as Order[] | null) ?? [];
-  const { data: items } = orders.length ? await supabase.from("order_items").select("*").in("order_id", orders.map((order) => order.id)) : { data: [] };
+  const { data: items, error: itemsError } = orders.length ? await supabase.from("order_items").select("*").in("order_id", orders.map((order) => order.id)) : { data: [], error: null };
+  if (itemsError) throw itemsError;
   const byOrder = new Map<string, OrderItem[]>();
   type RawOrderItem = Omit<OrderItem, "product_id"> & { product_id: string | number | null };
   for (const row of (items as RawOrderItem[] | null) ?? []) {

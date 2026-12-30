@@ -9,9 +9,11 @@ export async function POST(request: Request, context: { params: Promise<{ id: st
   const { id } = await context.params;
   try {
     const supabase = await createClient();
-    const { data: { user } } = await supabase.auth.getUser();
+    const { data: { user }, error: authError } = await supabase.auth.getUser();
+    if (authError) return NextResponse.json({ error: "Sign-in could not be verified. Please try again." }, { status: 503 });
     if (!user) return NextResponse.json({ error: "Please sign in to cancel this order." }, { status: 401 });
-    const { data: existing } = await supabase.from("orders").select("id,payment_status,payment_id,total_amount").eq("id", id).eq("user_id", user.id).maybeSingle();
+    const { data: existing, error: orderError } = await supabase.from("orders").select("id,payment_status,payment_id,total_amount").eq("id", id).eq("user_id", user.id).maybeSingle();
+    if (orderError) return NextResponse.json({ error: "We couldn’t load this order. Please try again." }, { status: 503 });
     if (!existing) return NextResponse.json({ error: "Order not found." }, { status: 404 });
     if (existing.payment_status === "paid" && (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET || !process.env.SUPABASE_SERVICE_ROLE_KEY)) return NextResponse.json({ error: "A secure refund service is not configured. Please contact the store before cancelling this paid order." }, { status: 503 });
 

@@ -2,8 +2,38 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
 import { useCart } from "@/components/cart-provider";
 import { Icon } from "@/components/icon";
+import { createClient } from "@/lib/supabase/browser";
+import { isSupabaseConfigured } from "@/lib/supabase/env";
+
+function DeliveryLocation({ pathname }: { pathname: string }) {
+  const [location, setLocation] = useState("Choose your address");
+
+  useEffect(() => {
+    if (!isSupabaseConfigured()) return;
+    let active = true;
+    const load = async () => {
+      try {
+        const supabase = createClient();
+        const { data: { user }, error: authError } = await supabase.auth.getUser();
+        if (authError) throw authError;
+        if (!user) { if (active) setLocation("Choose your address"); return; }
+        const { data, error } = await supabase.from("addresses").select("address_line,city,pincode").eq("user_id", user.id).order("is_default", { ascending: false }).order("created_at", { ascending: false }).limit(1).maybeSingle();
+        if (error) throw error;
+        if (active) setLocation(data ? `${data.address_line}, ${data.city} ${data.pincode}` : "Choose your address");
+      } catch {
+        if (active) setLocation("Choose your address");
+      }
+    };
+    void load();
+    window.addEventListener("quickkart:address-change", load);
+    return () => { active = false; window.removeEventListener("quickkart:address-change", load); };
+  }, [pathname]);
+
+  return <Link href="/addresses" className="delivery-location" title={location} aria-label={`Delivering to ${location}`}><span className="location-icon"><Icon name="pin" size={17} /></span><span><small>DELIVERING TO</small><strong>{location}</strong></span><Icon name="chevron" size={15} className="muted-icon" /></Link>;
+}
 
 export function SiteHeader() {
   const { itemCount } = useCart();
@@ -13,7 +43,7 @@ export function SiteHeader() {
     <header className="site-header">
       <div className="header-inner">
         <Link href="/" className="brand" aria-label="QuickKart home"><span className="brand-mark">q<span>.</span></span><span>quickkart</span></Link>
-        <Link href="/addresses" className="delivery-location"><span className="location-icon"><Icon name="pin" size={17} /></span><span><small>DELIVERING TO</small><strong>Choose your address</strong></span><Icon name="chevron" size={15} className="muted-icon" /></Link>
+        <DeliveryLocation pathname={pathname} />
         <nav className="header-nav" aria-label="Main navigation">
           <Link className={pathname === "/orders" ? "nav-link active" : "nav-link"} href="/orders">My orders</Link>
           <Link className="nav-link" href="/profile">Account</Link>

@@ -17,7 +17,11 @@ function normalize(body: ProductInput) {
   if (![price, mrp].every(Number.isFinite) || price < 0 || mrp < price) throw new Error("The MRP must be at least the selling price.");
   if (!Number.isInteger(stock) || stock < 0 || !Number.isInteger(threshold) || threshold < 0) throw new Error("Stock and low-stock threshold must be zero or greater.");
   const image = typeof body.image_url === "string" ? body.image_url.trim() : "";
-  if (image && !/^https:\/\//i.test(image)) throw new Error("Product image must use an HTTPS URL.");
+  if (image) {
+    let imageUrl: URL;
+    try { imageUrl = new URL(image); } catch { throw new Error("Use a valid product image URL from images.unsplash.com."); }
+    if (imageUrl.protocol !== "https:" || imageUrl.hostname !== "images.unsplash.com") throw new Error("Product images must be hosted on images.unsplash.com.");
+  }
   return { name, description: typeof body.description === "string" ? body.description.trim().slice(0, 500) : "", category, unit, price, mrp, image_url: image || null, emoji: typeof body.emoji === "string" ? body.emoji.trim().slice(0, 12) || "🛒" : "🛒", stock_quantity: stock, low_stock_threshold: threshold };
 }
 
@@ -25,7 +29,8 @@ async function requireAdmin() {
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
   if (!user) return { supabase, response: NextResponse.json({ error: "Sign in to continue." }, { status: 401 }) };
-  const { data: profile } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
+  const { data: profile, error: profileError } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
+  if (profileError) return { supabase, response: NextResponse.json({ error: "Could not verify administrator access." }, { status: 503 }) };
   if (profile?.role !== "admin") return { supabase, response: NextResponse.json({ error: "Administrator access required." }, { status: 403 }) };
   return { supabase, response: null };
 }
@@ -59,7 +64,7 @@ export async function DELETE(request: Request) {
     if (auth.response) return auth.response;
     const id = new URL(request.url).searchParams.get("id");
     if (!id) return NextResponse.json({ error: "Product ID is required." }, { status: 400 });
-    const { error } = await auth.supabase.from("products").update({ is_active: false }).eq("id", id);
+    const { error } = await auth.supabase.from("products").update({ is_active: false }).eq("id", id).select("id").single();
     if (error) throw error;
     return NextResponse.json({ ok: true });
   } catch { return NextResponse.json({ error: "Product couldn’t be deactivated." }, { status: 400 }); }

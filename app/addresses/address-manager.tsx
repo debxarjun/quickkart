@@ -24,8 +24,10 @@ export function AddressManager({ initialAddresses }: { initialAddresses: Address
 
   const load = async () => {
     const supabase = createClient();
-    const { data } = await supabase.from("addresses").select("*").order("is_default", { ascending: false }).order("created_at", { ascending: false });
+    const { data, error } = await supabase.from("addresses").select("*").order("is_default", { ascending: false }).order("created_at", { ascending: false });
+    if (error) { setTone("error"); setMessage(errorMessage(error, "We couldn’t refresh your saved addresses.")); return false; }
     setAddresses((data as Address[] | null) ?? []);
+    return true;
   };
 
   const save = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -48,25 +50,44 @@ export function AddressManager({ initialAddresses }: { initialAddresses: Address
         const { error: defaultError } = await supabase.rpc("quickkart_set_default_address", { p_address_id: data.id });
         if (defaultError) throw defaultError;
       }
-      await load(); setForm(null); setLocationLookup(null); setTone("success"); setMessage("Address saved.");
+      const refreshed = await load();
+      setForm(null); setLocationLookup(null);
+      window.dispatchEvent(new Event("quickkart:address-change"));
+      if (refreshed) { setTone("success"); setMessage("Address saved."); }
+      else { setTone("error"); setMessage("Address saved, but the saved list could not refresh. Reload this page to see it."); }
     } catch (error) { setTone("error"); setMessage(errorMessage(error, "We couldn’t save this address.")); }
     finally { setBusy(false); }
   };
 
   const setDefault = async (id: string) => {
     setBusy(true); setMessage("");
+    try {
     const { error } = await createClient().rpc("quickkart_set_default_address", { p_address_id: id });
     if (error) { setTone("error"); setMessage(error.message); }
-    else { await load(); setTone("success"); setMessage("Default delivery address updated."); }
-    setBusy(false);
+    else {
+      const refreshed = await load();
+      window.dispatchEvent(new Event("quickkart:address-change"));
+      if (refreshed) { setTone("success"); setMessage("Default delivery address updated."); }
+      else { setTone("error"); setMessage("Default address updated, but the saved list could not refresh. Reload this page to see it."); }
+    }
+    } catch (error) { setTone("error"); setMessage(errorMessage(error, "We couldn’t update your default address.")); }
+    finally { setBusy(false); }
   };
 
   const remove = async (address: Address) => {
     setBusy(true); setMessage("");
+    try {
     const { error } = await createClient().from("addresses").delete().eq("id", address.id);
     if (error) { setTone("error"); setMessage(error.message); }
-    else { await load(); if (form?.id === address.id) setForm(null); setTone("success"); setMessage("Address removed."); }
-    setBusy(false);
+    else {
+      const refreshed = await load();
+      if (form?.id === address.id) setForm(null);
+      window.dispatchEvent(new Event("quickkart:address-change"));
+      if (refreshed) { setTone("success"); setMessage("Address removed."); }
+      else { setTone("error"); setMessage("Address removed, but the saved list could not refresh. Reload this page to see the update."); }
+    }
+    } catch (error) { setTone("error"); setMessage(errorMessage(error, "We couldn’t remove this address.")); }
+    finally { setBusy(false); }
   };
 
   const detectLocation = () => {

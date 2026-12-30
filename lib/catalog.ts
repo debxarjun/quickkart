@@ -31,16 +31,12 @@ export const demoProducts: Product[] = [
 export async function getCatalogProducts(includeInactive = false): Promise<Product[]> {
   const { isSupabaseConfigured } = await import("@/lib/supabase/env");
   if (!isSupabaseConfigured()) return demoProducts;
-  try {
-    const { createClient } = await import("@/lib/supabase/server");
-    const supabase = await createClient();
-    let query = supabase.from("products").select("*").order("category").order("name");
-    if (!includeInactive) query = query.eq("is_active", true);
-    const { data, error } = await query;
-    if (error) throw error;
-    const rows = (data as (Omit<Product, "id"> & { id: string | number })[] | null) ?? [];
-    return rows.map((product) => ({ ...product, id: String(product.id) }));
-  } catch {
-    return demoProducts;
-  }
+  const { createClient } = await import("@/lib/supabase/server");
+  const supabase = await createClient();
+  let query = supabase.from("products").select("*").order("category").order("name");
+  if (!includeInactive) query = query.eq("is_active", true);
+  const { data, error } = await query;
+  if (error) throw error;
+  const rows = (data as (Omit<Product, "id"> & { id: string | number })[] | null) ?? [];
+  return rows.map((product) => ({ ...product, id: String(product.id) }));
 }

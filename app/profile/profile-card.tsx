@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { createClient } from "@/lib/supabase/browser";
+import { errorMessage } from "@/lib/format";
 import type { Profile } from "@/lib/types";
 
 export function ProfileCard({ profile, email }: { profile: Profile; email: string }) {
@@ -14,20 +15,27 @@ export function ProfileCard({ profile, email }: { profile: Profile; email: strin
   const [phone, setPhone] = useState(profile.phone ?? "");
   const signOut = async () => {
     setBusy(true);
-    const supabase = createClient();
-    const { error } = await supabase.auth.signOut();
-    if (error) setMessage("Couldn’t sign out. Please try again.");
-    else { router.push("/"); router.refresh(); }
-    setBusy(false);
+    setMessage("");
+    try {
+      const supabase = createClient();
+      const { error } = await supabase.auth.signOut();
+      if (error) throw error;
+      router.push("/"); router.refresh();
+    } catch { setMessage("Couldn’t sign out. Please try again."); }
+    finally { setBusy(false); }
   };
   const saveProfile = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault(); setBusy(true); setMessage("");
-    const supabase = createClient();
-    const { data: { user } } = await supabase.auth.getUser();
-    if (!user) { setMessage("Please sign in again to update your profile."); setBusy(false); return; }
-    const { error } = await supabase.from("profiles").update({ full_name: name.trim(), phone: phone.trim() || null }).eq("id", user.id);
-    if (error) setMessage(error.message); else { setMessage("Your details are saved."); router.refresh(); }
-    setBusy(false);
+    try {
+      const supabase = createClient();
+      const { data: { user }, error: authError } = await supabase.auth.getUser();
+      if (authError) throw authError;
+      if (!user) throw new Error("Please sign in again to update your profile.");
+      const { error } = await supabase.from("profiles").update({ full_name: name.trim(), phone: phone.trim() || null }).eq("id", user.id);
+      if (error) throw error;
+      setMessage("Your details are saved."); router.refresh();
+    } catch (error) { setMessage(errorMessage(error, "We couldn’t save your details.")); }
+    finally { setBusy(false); }
   };
   return <div className="page-shell"><div className="page-title-row"><div><span className="eyebrow">YOUR QUICKKART</span><h1>A good place to be.</h1><p>Your details, addresses and grocery orders in one place.</p></div><button className="button button-outline" onClick={() => void signOut()} disabled={busy}>{busy ? "One moment…" : "Sign out"}</button></div>
     {message && <p className="notice error">{message}</p>}

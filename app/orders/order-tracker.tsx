@@ -32,19 +32,27 @@ export function OrderTracker({ initialOrder, initialItems, initialEvents, initia
     const supabase = createClient();
     let active = true;
     const refresh = async () => {
-      const [{ data: latest }, { data: latestEvents }, { data: assignment }] = await Promise.all([
-        supabase.from("orders").select("*").eq("id", initialOrder.id).maybeSingle(),
-        supabase.from("order_status_events").select("*").eq("order_id", initialOrder.id).order("created_at"),
-        supabase.from("delivery_assignments").select("delivery_user_id").eq("order_id", initialOrder.id).maybeSingle(),
-      ]);
-      if (!active) return;
-      if (latest) setOrder(latest as Order);
-      if (latestEvents) setEvents(latestEvents as OrderEvent[]);
-      if (assignment?.delivery_user_id) {
-        const { data } = await supabase.from("profiles").select("id,full_name,phone,role").eq("id", assignment.delivery_user_id).maybeSingle();
-        if (active) setDeliveryPerson((data as Profile | null) ?? null);
+      try {
+        const [orderResult, eventsResult, assignmentResult] = await Promise.all([
+          supabase.from("orders").select("*").eq("id", initialOrder.id).maybeSingle(),
+          supabase.from("order_status_events").select("*").eq("order_id", initialOrder.id).order("created_at"),
+          supabase.from("delivery_assignments").select("delivery_user_id").eq("order_id", initialOrder.id).maybeSingle(),
+        ]);
+        if (orderResult.error) throw orderResult.error;
+        if (eventsResult.error) throw eventsResult.error;
+        if (assignmentResult.error) throw assignmentResult.error;
+        if (!active) return;
+        if (orderResult.data) setOrder(orderResult.data as Order);
+        if (eventsResult.data) setEvents(eventsResult.data as OrderEvent[]);
+        if (assignmentResult.data?.delivery_user_id) {
+          const { data, error } = await supabase.from("profiles").select("id,full_name,phone,role").eq("id", assignmentResult.data.delivery_user_id).maybeSingle();
+          if (error) throw error;
+          if (active) setDeliveryPerson((data as Profile | null) ?? null);
+        }
+        if (active) router.refresh();
+      } catch (error) {
+        if (active) { setNotice(errorMessage(error, "Live order updates are temporarily unavailable.")); setNoticeTone("error"); }
       }
-      router.refresh();
     };
     const channel = supabase.channel(`quickkart-order-${initialOrder.id}`)
       .on("postgres_changes", { event: "*", schema: "public", table: "orders", filter: `id=eq.${initialOrder.id}` }, () => { void refresh(); })

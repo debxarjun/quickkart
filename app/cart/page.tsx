@@ -6,5 +6,6 @@ export const metadata: Metadata = { title: "Your basket" };
 
 export default async function CartPage() {
   const products = await getCatalogProducts();
-  return <CartView products={products} />;
+  const onlinePaymentsEnabled = Boolean(process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET);
+  return <CartView products={products} onlinePaymentsEnabled={onlinePaymentsEnabled} />;
 }

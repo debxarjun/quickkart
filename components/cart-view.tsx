@@ -29,7 +29,7 @@ async function ensureRazorpay() {
   });
 }
 
-export function CartView({ products }: { products: Product[] }) {
+export function CartView({ products, onlinePaymentsEnabled }: { products: Product[]; onlinePaymentsEnabled: boolean }) {
   const router = useRouter();
   const { cart, loaded, add, decrement, remove, clear } = useCart();
   const [addresses, setAddresses] = useState<Address[]>([]);
@@ -38,6 +38,8 @@ export function CartView({ products }: { products: Product[] }) {
   const [deliveryFee, setDeliveryFee] = useState(25);
   const [freeThreshold, setFreeThreshold] = useState(499);
   const [busy, setBusy] = useState(false);
+  const [backendLoaded, setBackendLoaded] = useState(() => !isSupabaseConfigured());
+  const [backendError, setBackendError] = useState("");
   const [message, setMessage] = useState("");
   const [messageTone, setMessageTone] = useState<"error" | "info">("error");
 
@@ -47,22 +49,27 @@ export function CartView({ products }: { products: Product[] }) {
     const load = async () => {
       try {
         const supabase = createClient();
-        const { data: { user } } = await supabase.auth.getUser();
-        if (user) {
-          const { data } = await supabase.from("addresses").select("*").eq("user_id", user.id).order("is_default", { ascending: false }).order("created_at", { ascending: false });
-          if (active) {
-            const saved = (data as Address[] | null) ?? [];
-            setAddresses(saved);
-            setAddressId(saved.find((item) => item.is_default)?.id ?? saved[0]?.id ?? "");
-          }
+        const { data: { user }, error: authError } = await supabase.auth.getUser();
+        if (authError) throw authError;
+        if (!user) throw new Error("Please sign in again to load checkout details.");
+        const { data, error: addressesError } = await supabase.from("addresses").select("*").eq("user_id", user.id).order("is_default", { ascending: false }).order("created_at", { ascending: false });
+        if (addressesError) throw addressesError;
+        const saved = (data as Address[] | null) ?? [];
+        if (active) {
+          setAddresses(saved);
+          setAddressId(saved.find((item) => item.is_default)?.id ?? saved[0]?.id ?? "");
         }
-        const { data: settings } = await supabase.from("store_settings").select("delivery_fee,free_delivery_threshold").eq("singleton", true).maybeSingle();
-        if (active && settings) {
-          setDeliveryFee(Number(settings.delivery_fee));
-          setFreeThreshold(Number(settings.free_delivery_threshold));
+        const { data: settings, error: settingsError } = await supabase.from("store_settings").select("delivery_fee,free_delivery_threshold").eq("singleton", true).maybeSingle();
+        if (settingsError) throw settingsError;
+        if (!settings) throw new Error("Delivery settings are not available yet.");
+        if (active) {
+          setDeliveryFee(Math.max(0, Number(settings.delivery_fee)));
+          setFreeThreshold(Math.max(0, Number(settings.free_delivery_threshold)));
         }
-      } catch {
-        // The main storefront stays usable while Supabase is being configured.
+      } catch (error) {
+        if (active) setBackendError(errorMessage(error, "We couldn’t load your address and delivery settings. Refresh the page and try again."));
+      } finally {
+        if (active) setBackendLoaded(true);
       }
     };
     void load();
@@ -86,7 +93,7 @@ export function CartView({ products }: { products: Product[] }) {
 
   const checkout = async () => {
     setMessage("");
-    if (!items.length) return;
+    if (!items.length || backendError) return;
     if (!isSupabaseConfigured()) {
       setMessage("Connect Supabase and run the QuickKart migration to enable checkout.");
       setMessageTone("info");
@@ -118,7 +125,6 @@ export function CartView({ products }: { products: Product[] }) {
         name: "QuickKart",
         description: `Grocery order ${data.orderNumber}`,
         order_id: data.razorpay.orderId,
-        prefill: { name: addresses.find((address) => address.id === addressId)?.label ?? "" },
         theme: { color: "#125c43" },
         handler: (result) => { void verifyPayment(data, result).catch((error: unknown) => { setMessage(errorMessage(error)); setMessageTone("error"); setBusy(false); }); },
         modal: { ondismiss: () => setBusy(false) },
@@ -132,7 +138,7 @@ export function CartView({ products }: { products: Product[] }) {
     }
   };
 
-  if (!loaded) return <div className="page-shell"><div className="loading-skeleton" style={{ height: 280 }} /></div>;
+  if (!loaded || (isSupabaseConfigured() && !backendLoaded)) return <div className="page-shell"><div className="loading-skeleton" style={{ height: 280 }} /></div>;
   if (!items.length) return <div className="page-shell"><div className="page-title-row"><div><span className="eyebrow">YOUR BASKET</span><h1>Room for something good?</h1></div></div><div className="cart-empty"><span aria-hidden="true">🧺</span><h2>Your basket is taking a breather</h2><p>Let’s find a few lovely things to bring home.</p><Link className="button button-primary" href="/">Browse groceries <Icon name="arrow" size={16} /></Link></div></div>;
 
   return <div className="page-shell">
@@ -140,10 +146,11 @@ export function CartView({ products }: { products: Product[] }) {
     <div className="cart-layout"><section className="cart-list" aria-label="Cart items">{items.map(({ product, quantity }) => <article className="cart-item" key={product.id}><div className="cart-thumb" aria-hidden="true">{product.emoji}</div><div><h3>{product.name}</h3><small>{product.unit}</small><div className="line-price">{inr(product.price * quantity)}</div></div><div className="cart-item-side"><div className="cart-quantity"><button aria-label={`Remove one ${product.name}`} onClick={() => decrement(product.id)}><Icon name="minus" size={13} /></button><b>{quantity}</b><button aria-label={`Add one ${product.name}`} onClick={() => add(product.id)}><Icon name="plus" size={13} /></button></div><button className="remove-button" aria-label={`Remove ${product.name} from basket`} onClick={() => remove(product.id)}><Icon name="close" size={15} /></button></div></article>)}</section>
       <aside className="cart-aside"><div className="summary-card"><h2>Delivery & payment</h2><div className="delivery-progress">{remaining ? <>You’re {inr(remaining)} away from free delivery.<div className="progress-track"><span style={{ width: `${progress}%` }} /></div></> : <>Lovely! Your delivery fee is on us.<div className="progress-track"><span style={{ width: "100%" }} /></div></>}</div>
           <div className="checkout-section"><h3>Deliver to</h3>{addresses.length ? <div className="address-select">{addresses.map((address) => <label className="address-option" key={address.id}><input type="radio" name="address" checked={addressId === address.id} onChange={() => setAddressId(address.id)} /><span><strong>{address.label}{address.is_default ? " · Default" : ""}</strong><small>{address.address_line}, {address.city} {address.pincode}</small></span></label>)}<Link href="/addresses" className="text-button">Manage addresses →</Link></div> : <><p className="legal-note">Choose where we should bring your groceries.</p><Link href="/addresses" className="button button-outline" style={{ width: "100%", marginTop: 7 }}>{isSupabaseConfigured() ? "Add a delivery address" : "Set up your address"}</Link></>}</div>
-          <div className="checkout-section"><h3>How would you like to pay?</h3><div className="payment-row"><label className="payment-option"><input type="radio" name="payment" checked={paymentMethod === "COD"} onChange={() => setPaymentMethod("COD")} /><span><strong>Cash on delivery</strong><small>Pay when it arrives</small></span></label><label className="payment-option"><input type="radio" name="payment" checked={paymentMethod === "UPI"} onChange={() => setPaymentMethod("UPI")} /><span><strong>UPI / card</strong><small>Secure Razorpay checkout</small></span></label></div></div>
+          <div className="checkout-section"><h3>How would you like to pay?</h3><div className="payment-row"><label className="payment-option"><input type="radio" name="payment" checked={paymentMethod === "COD"} onChange={() => setPaymentMethod("COD")} /><span><strong>Cash on delivery</strong><small>Pay when it arrives</small></span></label>{onlinePaymentsEnabled && <label className="payment-option"><input type="radio" name="payment" checked={paymentMethod === "UPI"} onChange={() => setPaymentMethod("UPI")} /><span><strong>UPI / card</strong><small>Secure Razorpay checkout</small></span></label>}</div>{!onlinePaymentsEnabled && <p className="legal-note" style={{ margin: "9px 0 0" }}>Online payments will appear here when the store enables them. Cash on delivery is available.</p>}</div>
           <div className="checkout-section"><h3>Bill details</h3><div className="summary-row"><span>Items subtotal</span><strong>{inr(subtotal)}</strong></div><div className="summary-row"><span>Delivery</span><strong>{finalDeliveryFee ? inr(finalDeliveryFee) : <span style={{ color: "#368358" }}>FREE</span>}</strong></div><div className="summary-row summary-total"><span>Total</span><strong>{inr(total)}</strong></div></div>
+          {backendError && <p className="notice error" role="alert" style={{ marginTop: 14 }}>{backendError}</p>}
           {message && <p className={`notice ${messageTone}`} role="alert" style={{ marginTop: 14 }}>{message}</p>}
-          <button className="button button-primary checkout-button" onClick={() => void checkout()} disabled={busy || !items.length}>{busy ? "Preparing your order…" : <>Place order <span>·</span> {inr(total)}</>}</button>
+          <button className="button button-primary checkout-button" onClick={() => void checkout()} disabled={busy || !items.length || Boolean(backendError)}>{busy ? "Preparing your order…" : <>Place order <span>·</span> {inr(total)}</>}</button>
           {!isSupabaseConfigured() && <div className="checkout-setup">The storefront is running in preview mode. Configure Supabase in <code>.env.local</code> for real orders.</div>}
           <p className="checkout-note"><Icon name="shield" size={13} /> {paymentMethod === "UPI" ? "Payment is securely processed by Razorpay." : "Your order is checked against live stock before it’s confirmed."}</p>
         </div></aside></div>

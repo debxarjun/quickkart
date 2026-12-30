@@ -7,7 +7,8 @@ export async function getCurrentUserAndProfile() {
   const supabase = await createClient();
   const { data: { user }, error } = await supabase.auth.getUser();
   if (error || !user) return { supabase, user: null, profile: null as Profile | null };
-  const { data } = await supabase.from("profiles").select("id,full_name,phone,role").eq("id", user.id).maybeSingle();
+  const { data, error: profileError } = await supabase.from("profiles").select("id,full_name,phone,role").eq("id", user.id).maybeSingle();
+  if (profileError) throw profileError;
   return { supabase, user, profile: (data as Profile | null) ?? null };
 }
 

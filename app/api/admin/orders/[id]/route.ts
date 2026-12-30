@@ -9,14 +9,17 @@ export async function PATCH(request: Request, context: { params: Promise<{ id: s
   const { id } = await context.params;
   try {
     const supabase = await createClient();
-    const { data: { user } } = await supabase.auth.getUser();
+    const { data: { user }, error: authError } = await supabase.auth.getUser();
+    if (authError) return NextResponse.json({ error: "Sign-in could not be verified. Please try again." }, { status: 503 });
     if (!user) return NextResponse.json({ error: "Sign in to continue." }, { status: 401 });
-    const { data: profile } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
+    const { data: profile, error: profileError } = await supabase.from("profiles").select("role").eq("id", user.id).maybeSingle();
+    if (profileError) return NextResponse.json({ error: "Could not verify administrator access." }, { status: 503 });
     if (profile?.role !== "admin") return NextResponse.json({ error: "Administrator access required." }, { status: 403 });
     const body = await request.json() as { status?: unknown; deliveryUserId?: unknown };
     if (typeof body.status !== "string") return NextResponse.json({ error: "Choose an order status." }, { status: 400 });
     if (body.status === "cancelled") {
-      const { data: existing } = await supabase.from("orders").select("payment_status,payment_id").eq("id", id).maybeSingle();
+      const { data: existing, error: orderError } = await supabase.from("orders").select("payment_status,payment_id").eq("id", id).maybeSingle();
+      if (orderError) return NextResponse.json({ error: "We couldn’t load this order. Please try again." }, { status: 503 });
       if (!existing) return NextResponse.json({ error: "Order not found." }, { status: 404 });
       if (existing.payment_status === "paid" && (!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET || !process.env.SUPABASE_SERVICE_ROLE_KEY)) return NextResponse.json({ error: "Refund credentials are missing. Configure Razorpay and the server-only Supabase key first." }, { status: 503 });
       const { data, error } = await supabase.rpc("quickkart_cancel_order", { p_order_id: id, p_reason: "Cancelled by store" }).single();

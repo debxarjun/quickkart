@@ -20,6 +20,7 @@ function tone(category: string) {
 function ProductCard({ product, index }: { product: Product; index: number }) {
   const { cart, add, decrement } = useCart();
   const [favorite, setFavorite] = useState(false);
+  const [imageFailed, setImageFailed] = useState(false);
   const quantity = cart[product.id] ?? 0;
   const discount = product.mrp > 0 ? Math.round((1 - product.price / product.mrp) * 100) : 0;
   return (
@@ -27,7 +28,7 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
       <div className={`product-art ${tone(product.category)}`}>
         {discount > 0 && <span className="discount-badge">{discount}% OFF</span>}
         <button className={`favorite-button ${favorite ? "is-favorite" : ""}`} aria-label={favorite ? `Remove ${product.name} from favourites` : `Add ${product.name} to favourites`} onClick={() => setFavorite(!favorite)}><Icon name="heart" size={18} /></button>
-        {product.image_url ? <Image src={product.image_url} alt={product.name} fill sizes="(max-width: 640px) 45vw, (max-width: 1000px) 30vw, 220px" className="product-photo" /> : <span className="product-emoji" aria-hidden="true">{product.emoji || "🛒"}</span>}
+        {product.image_url && !imageFailed ? <Image src={product.image_url} alt={product.name} fill sizes="(max-width: 640px) 45vw, (max-width: 1000px) 30vw, 220px" className="product-photo" onError={() => setImageFailed(true)} /> : <span className="product-emoji" aria-hidden="true">{product.emoji || "🛒"}</span>}
         {quantity === 0 ? <button className="add-button" onClick={() => add(product.id)} disabled={product.stock_quantity < 1}>{product.stock_quantity < 1 ? "Sold out" : "ADD"}<span aria-hidden="true">{quantity === 0 && product.stock_quantity > 0 ? "+" : ""}</span></button> : <div className="quantity-control" aria-label={`${quantity} ${product.name} in cart`}><button aria-label={`Remove one ${product.name}`} onClick={() => decrement(product.id)}><Icon name="minus" size={15} /></button><b>{quantity}</b><button aria-label={`Add one ${product.name}`} onClick={() => add(product.id)}><Icon name="plus" size={15} /></button></div>}
       </div>
       <div className="product-info"><span className="product-unit">{product.unit}</span><h3>{product.name}</h3><p>{product.description}</p><div className="product-price"><strong>{inr(product.price)}</strong>{product.mrp > product.price && <del>{inr(product.mrp)}</del>}</div></div>

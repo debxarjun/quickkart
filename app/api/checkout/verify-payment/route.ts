@@ -7,14 +7,16 @@ export const runtime = "nodejs";
 export async function POST(request: Request) {
   try {
     const supabase = await createClient();
-    const { data: { user } } = await supabase.auth.getUser();
+    const { data: { user }, error: authError } = await supabase.auth.getUser();
+    if (authError) return NextResponse.json({ error: "Sign-in could not be verified. Please try again." }, { status: 503 });
     if (!user) return NextResponse.json({ error: "Please sign in again to verify this payment." }, { status: 401 });
     const body = await request.json() as { orderId?: unknown; razorpay_order_id?: unknown; razorpay_payment_id?: unknown; razorpay_signature?: unknown };
     if (typeof body.orderId !== "string" || typeof body.razorpay_order_id !== "string" || typeof body.razorpay_payment_id !== "string" || typeof body.razorpay_signature !== "string") {
       return NextResponse.json({ error: "Payment details are incomplete." }, { status: 400 });
     }
     const { data: order, error } = await supabase.from("orders").select("id,order_number,total_amount,payment_method,payment_status,payment_provider_order_id,user_id").eq("id", body.orderId).eq("user_id", user.id).single();
-    if (error || !order) return NextResponse.json({ error: "We couldn’t find this order." }, { status: 404 });
+    if (error) return NextResponse.json({ error: "We couldn’t load this order. Please refresh and try again." }, { status: 503 });
+    if (!order) return NextResponse.json({ error: "We couldn’t find this order." }, { status: 404 });
     if (order.payment_status === "paid") return NextResponse.json({ orderId: order.id, orderNumber: order.order_number });
     if (order.payment_method !== "UPI" || order.payment_status !== "pending" || order.payment_provider_order_id !== body.razorpay_order_id) return NextResponse.json({ error: "This payment does not match the order." }, { status: 400 });
     if (!verifyCheckoutSignature(order.payment_provider_order_id, body.razorpay_payment_id, body.razorpay_signature)) return NextResponse.json({ error: "Payment signature could not be verified." }, { status: 400 });
