@@ -110,7 +110,7 @@ export function AddressManager({ initialAddresses }: { initialAddresses: Address
             : "The map found your area but not the exact street address. Add your street and house or apartment number, then review the map pin.");
       } catch (error) { setTone("error"); setMessage(errorMessage(error)); }
       finally { setLocating(false); }
-    }, (error) => { setTone("error"); setMessage(error.code === error.PERMISSION_DENIED ? "Location access is blocked for QuickKart. Allow location in your browser’s site settings, then tap Use my current location again." : "We couldn’t get your current location. Try again or enter it manually."); setLocating(false); }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
+    }, (error) => { setTone("error"); setMessage(error.code === error.PERMISSION_DENIED ? "Location access is blocked for QuickKart. Allow location in your browser’s site settings, then tap Use my current location again." : "We couldn’t get your current location. Try again or enter it manually."); setLocating(false); }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 0 });
   };
 
   return <div>
