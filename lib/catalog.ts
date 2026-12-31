@@ -48,8 +48,12 @@ export async function getCatalogCategories(): Promise<ProductCategory[]> {
   const { createClient } = await import("@/lib/supabase/server");
   const supabase = await createClient();
   const { data, error } = await supabase.from("product_categories").select("name,emoji,sort_order,is_active").eq("is_active", true).order("sort_order").order("name");
-  if (error) throw error;
-  return (data as ProductCategory[] | null) ?? fallback;
+  if (error) {
+    console.error("QuickKart categories are unavailable; using the built-in category list.", error.message);
+    return fallback;
+  }
+  const result = (data as ProductCategory[] | null) ?? [];
+  return result.length ? result : fallback;
 }
 
 export async function getStoreBanners(): Promise<StoreBanner[]> {
@@ -58,6 +62,9 @@ export async function getStoreBanners(): Promise<StoreBanner[]> {
   const { createClient } = await import("@/lib/supabase/server");
   const supabase = await createClient();
   const { data, error } = await supabase.from("store_banners").select("*").eq("is_active", true).order("sort_order").limit(5);
-  if (error) throw error;
+  if (error) {
+    console.error("QuickKart promotions are unavailable; using the built-in storefront banners.", error.message);
+    return [];
+  }
   return (data as StoreBanner[] | null) ?? [];
 }
