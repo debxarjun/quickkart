@@ -8,7 +8,7 @@ import { Icon } from "@/components/icon";
 import { createClient } from "@/lib/supabase/browser";
 import { isSupabaseConfigured } from "@/lib/supabase/env";
 import { errorMessage, inr } from "@/lib/format";
-import type { Address, Product } from "@/lib/types";
+import type { Address, DeliveryWindow, Product } from "@/lib/types";
 
 type RazorpayResponse = { razorpay_order_id: string; razorpay_payment_id: string; razorpay_signature: string };
 type CheckoutResponse = { orderId: string; orderNumber: string; total: number; razorpay?: { keyId: string; orderId: string; amount: number; currency: string } };
@@ -45,6 +45,8 @@ export function CartView({ products, onlinePaymentsEnabled, initialNotice = "" }
   const router = useRouter();
   const { cart, loaded, add, decrement, remove, clear } = useCart();
   const [addresses, setAddresses] = useState<Address[]>([]);
+  const [windows, setWindows] = useState<DeliveryWindow[]>([]);
+  const [deliveryWindowId, setDeliveryWindowId] = useState("");
   const [addressId, setAddressId] = useState("");
   const [paymentMethod, setPaymentMethod] = useState<"COD" | "UPI">("COD");
   const [deliveryFee, setDeliveryFee] = useState(25);
@@ -78,6 +80,9 @@ export function CartView({ products, onlinePaymentsEnabled, initialNotice = "" }
           setDeliveryFee(Math.max(0, Number(settings.delivery_fee)));
           setFreeThreshold(Math.max(0, Number(settings.free_delivery_threshold)));
         }
+        const { data: availableWindows, error: windowsError } = await supabase.rpc("quickkart_available_delivery_windows");
+        if (windowsError) throw windowsError;
+        if (active) setWindows((availableWindows as DeliveryWindow[] | null) ?? []);
       } catch (error) {
         if (active) setBackendError(errorMessage(error, "We couldn’t load your address and delivery settings. Refresh the page and try again."));
       } finally {
@@ -121,7 +126,7 @@ export function CartView({ products, onlinePaymentsEnabled, initialNotice = "" }
     }
     setBusy(true);
     try {
-      const response = await fetch("/api/checkout/create-order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ addressId, paymentMethod, cart }) });
+      const response = await fetch("/api/checkout/create-order", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ addressId, paymentMethod, cart, deliveryWindowId: deliveryWindowId || null }) });
       const data = await response.json() as CheckoutResponse & { error?: string };
       if (!response.ok) throw new Error(data.error ?? "We couldn’t start checkout.");
       if (paymentMethod === "COD") {
@@ -161,6 +166,7 @@ export function CartView({ products, onlinePaymentsEnabled, initialNotice = "" }
     <div className="cart-layout"><section className="cart-list" aria-label="Cart items">{items.map(({ product, quantity }) => <article className="cart-item" key={product.id}><div className="cart-thumb" aria-hidden="true">{product.emoji}</div><div><h3>{product.name}</h3><small>{product.unit}</small>{quantity > product.stock_quantity && <small className="stock-low">{product.stock_quantity > 0 ? `Only ${product.stock_quantity} in stock. Reduce the quantity.` : "Currently sold out. Remove this item or wait for restock."}</small>}<div className="line-price">{inr(product.price * quantity)}</div></div><div className="cart-item-side"><div className="cart-quantity"><button aria-label={`Remove one ${product.name}`} onClick={() => decrement(product.id)}><Icon name="minus" size={13} /></button><b>{quantity}</b><button aria-label={`Add one ${product.name}`} onClick={() => add(product.id)} disabled={quantity >= product.stock_quantity}><Icon name="plus" size={13} /></button></div><button className="remove-button" aria-label={`Remove ${product.name} from basket`} onClick={() => remove(product.id)}><Icon name="close" size={15} /></button></div></article>)}</section>
       <aside className="cart-aside"><div className="summary-card"><h2>Delivery & payment</h2><div className="delivery-progress">{remaining ? <>You’re {inr(remaining)} away from free delivery.<div className="progress-track"><span style={{ width: `${progress}%` }} /></div></> : <>Lovely! Your delivery fee is on us.<div className="progress-track"><span style={{ width: "100%" }} /></div></>}</div>
           <div className="checkout-section"><h3>Deliver to</h3>{addresses.length ? <div className="address-select">{addresses.map((address) => <label className="address-option" key={address.id}><input type="radio" name="address" checked={addressId === address.id} onChange={() => setAddressId(address.id)} /><span><strong>{address.label}{address.is_default ? " · Default" : ""}</strong><small>{address.address_line}, {address.city} {address.pincode}</small></span></label>)}<Link href="/addresses" className="text-button">Manage addresses →</Link></div> : <><p className="legal-note">Choose where we should bring your groceries.</p><Link href="/addresses" className="button button-outline" style={{ width: "100%", marginTop: 7 }}>{isSupabaseConfigured() ? "Add a delivery address" : "Set up your address"}</Link></>}</div>
+          <div className="checkout-section"><h3>Delivery time</h3><label className="delivery-window-select"><span className="delivery-window-icon">↗</span><select value={deliveryWindowId} onChange={(event) => setDeliveryWindowId(event.target.value)} aria-label="Choose delivery time"><option value="">Express · 30–45 minutes</option>{windows.map((window) => <option key={window.id} value={window.id}>{window.label} · {window.spots_remaining ?? window.capacity} spots</option>)}</select></label><p className="legal-note" style={{ marginTop: 6 }}>{deliveryWindowId ? "Your chosen time is reserved when the order is placed." : windows.length ? "Pick a later window or get the basket as soon as possible." : "Express delivery is available. The store has no future slots open right now."}</p></div>
           <div className="checkout-section"><h3>How would you like to pay?</h3><div className="payment-row"><label className="payment-option"><input type="radio" name="payment" checked={paymentMethod === "COD"} onChange={() => setPaymentMethod("COD")} /><span><strong>Cash on delivery</strong><small>Pay when it arrives</small></span></label>{onlinePaymentsEnabled && <label className="payment-option"><input type="radio" name="payment" checked={paymentMethod === "UPI"} onChange={() => setPaymentMethod("UPI")} /><span><strong>UPI / card</strong><small>Secure Razorpay checkout</small></span></label>}</div>{!onlinePaymentsEnabled && <p className="legal-note" style={{ margin: "9px 0 0" }}>Online payments will appear here when the store enables them. Cash on delivery is available.</p>}</div>
           <div className="checkout-section"><h3>Bill details</h3><div className="summary-row"><span>Items subtotal</span><strong>{inr(subtotal)}</strong></div><div className="summary-row"><span>Delivery</span><strong>{finalDeliveryFee ? inr(finalDeliveryFee) : <span style={{ color: "#368358" }}>FREE</span>}</strong></div><div className="summary-row summary-total"><span>Total</span><strong>{inr(total)}</strong></div></div>
           {staleIds.length > 0 && <p className="notice info" role="status" style={{ marginTop: 14 }}>{staleIds.length} saved {staleIds.length === 1 ? "item is" : "items are"} no longer available. <button type="button" className="text-button" onClick={() => staleIds.forEach(remove)}>Remove unavailable items</button></p>}

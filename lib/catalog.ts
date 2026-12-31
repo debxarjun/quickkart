@@ -1,5 +1,5 @@
 import "server-only";
-import type { Product } from "@/lib/types";
+import type { Product, ProductCategory, StoreBanner } from "@/lib/types";
 
 export const categories = [
   { name: "Fruits & vegetables", emoji: "🥑", tint: "mint" },
@@ -39,4 +39,25 @@ export async function getCatalogProducts(includeInactive = false): Promise<Produ
   if (error) throw error;
   const rows = (data as (Omit<Product, "id"> & { id: string | number })[] | null) ?? [];
   return rows.map((product) => ({ ...product, id: String(product.id) }));
+}
+
+export async function getCatalogCategories(): Promise<ProductCategory[]> {
+  const fallback = categories.map((category, index) => ({ ...category, sort_order: index * 10, is_active: true }));
+  const { isSupabaseConfigured } = await import("@/lib/supabase/env");
+  if (!isSupabaseConfigured()) return fallback;
+  const { createClient } = await import("@/lib/supabase/server");
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("product_categories").select("name,emoji,sort_order,is_active").eq("is_active", true).order("sort_order").order("name");
+  if (error) throw error;
+  return (data as ProductCategory[] | null) ?? fallback;
+}
+
+export async function getStoreBanners(): Promise<StoreBanner[]> {
+  const { isSupabaseConfigured } = await import("@/lib/supabase/env");
+  if (!isSupabaseConfigured()) return [];
+  const { createClient } = await import("@/lib/supabase/server");
+  const supabase = await createClient();
+  const { data, error } = await supabase.from("store_banners").select("*").eq("is_active", true).order("sort_order").limit(5);
+  if (error) throw error;
+  return (data as StoreBanner[] | null) ?? [];
 }

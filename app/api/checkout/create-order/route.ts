@@ -5,7 +5,7 @@ import { createClient } from "@/lib/supabase/server";
 export const runtime = "nodejs";
 
 function safeMessage(message: string) {
-  if (/not enough stock|no longer available|select a saved delivery address|quantity is invalid|cart contains|cart item count/i.test(message)) return message;
+  if (/not enough stock|no longer available|select a saved delivery address|quantity is invalid|cart contains|cart item count|delivery slot|slot just filled/i.test(message)) return message;
   if (/authentication required/i.test(message)) return "Please sign in to place your order.";
   return "We couldn’t place this order. Your basket is still saved; please check your details and try again.";
 }
@@ -16,9 +16,10 @@ export async function POST(request: Request) {
     const { data: { user } } = await supabase.auth.getUser();
     if (!user) return NextResponse.json({ error: "Please sign in to place your order." }, { status: 401 });
 
-    const body = await request.json() as { addressId?: unknown; paymentMethod?: unknown; cart?: unknown };
+    const body = await request.json() as { addressId?: unknown; paymentMethod?: unknown; cart?: unknown; deliveryWindowId?: unknown };
     if (typeof body.addressId !== "string" || !/^[\da-f]{8}-[\da-f-]{27}$/i.test(body.addressId)) return NextResponse.json({ error: "Choose a valid saved delivery address." }, { status: 400 });
     if (body.paymentMethod !== "COD" && body.paymentMethod !== "UPI") return NextResponse.json({ error: "Choose Cash on Delivery or UPI." }, { status: 400 });
+    if (body.deliveryWindowId !== undefined && body.deliveryWindowId !== null && (typeof body.deliveryWindowId !== "string" || !/^[\da-f]{8}-[\da-f-]{27}$/i.test(body.deliveryWindowId))) return NextResponse.json({ error: "Choose an available delivery time." }, { status: 400 });
     if (!body.cart || typeof body.cart !== "object" || Array.isArray(body.cart)) return NextResponse.json({ error: "Your basket is empty or invalid." }, { status: 400 });
     const entries = Object.entries(body.cart as Record<string, unknown>);
     if (!entries.length || entries.length > 80) return NextResponse.json({ error: "Your basket must contain between 1 and 80 products." }, { status: 400 });
@@ -33,6 +34,14 @@ export async function POST(request: Request) {
     }).single();
     if (error || !data) return NextResponse.json({ error: safeMessage(error?.message ?? "Order was not saved") }, { status: 400 });
     const saved = data as { id: string; order_number: string; total_amount: number | string; payment_method: string };
+
+    if (typeof body.deliveryWindowId === "string") {
+      const { error: windowError } = await supabase.rpc("quickkart_set_order_delivery_window", { p_order_id: saved.id, p_window_id: body.deliveryWindowId });
+      if (windowError) {
+        await supabase.rpc("quickkart_cancel_order", { p_order_id: saved.id, p_reason: "Selected delivery window was unavailable" });
+        return NextResponse.json({ error: safeMessage(windowError.message) }, { status: 409 });
+      }
+    }
 
     if (body.paymentMethod === "COD") {
       return NextResponse.json({ orderId: saved.id, orderNumber: saved.order_number, total: Number(saved.total_amount) }, { status: 201 });

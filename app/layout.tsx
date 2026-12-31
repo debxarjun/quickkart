@@ -4,6 +4,7 @@ import "./auth.css";
 import "./mobile-nav.css";
 import "./delivery-live.css";
 import "./delivery-live-map.css";
+import "./catalog-features.css";
 import { CartProvider } from "@/components/cart-provider";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
 

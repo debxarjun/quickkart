@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 
 export const runtime = "nodejs";
 
-type ProductInput = { id?: unknown; name?: unknown; description?: unknown; category?: unknown; unit?: unknown; price?: unknown; mrp?: unknown; image_url?: unknown; emoji?: unknown; stock_quantity?: unknown; low_stock_threshold?: unknown; is_active?: unknown };
+type ProductInput = { id?: unknown; name?: unknown; description?: unknown; category?: unknown; unit?: unknown; price?: unknown; mrp?: unknown; image_url?: unknown; variant_group?: unknown; brand?: unknown; emoji?: unknown; stock_quantity?: unknown; low_stock_threshold?: unknown; is_active?: unknown };
 
 function normalize(body: ProductInput) {
   const name = typeof body.name === "string" ? body.name.trim() : "";
@@ -19,10 +19,14 @@ function normalize(body: ProductInput) {
   const image = typeof body.image_url === "string" ? body.image_url.trim() : "";
   if (image) {
     let imageUrl: URL;
-    try { imageUrl = new URL(image); } catch { throw new Error("Use a valid product image URL from images.unsplash.com."); }
-    if (imageUrl.protocol !== "https:" || imageUrl.hostname !== "images.unsplash.com") throw new Error("Product images must be hosted on images.unsplash.com.");
+    try { imageUrl = new URL(image); } catch { throw new Error("Use a valid secure product image URL."); }
+    const projectOrigin = process.env.NEXT_PUBLIC_SUPABASE_URL ? new URL(process.env.NEXT_PUBLIC_SUPABASE_URL).origin : "";
+    const ownStorageImage = Boolean(projectOrigin && imageUrl.origin === projectOrigin && imageUrl.pathname.startsWith("/storage/v1/object/public/product-images/"));
+    if (imageUrl.protocol !== "https:" || (imageUrl.hostname !== "images.unsplash.com" && !ownStorageImage)) throw new Error("Choose a secure Unsplash image or upload an image to the QuickKart product library.");
   }
-  return { name, description: typeof body.description === "string" ? body.description.trim().slice(0, 500) : "", category, unit, price, mrp, image_url: image || null, emoji: typeof body.emoji === "string" ? body.emoji.trim().slice(0, 12) || "🛒" : "🛒", stock_quantity: stock, low_stock_threshold: threshold };
+  const variant_group = typeof body.variant_group === "string" ? body.variant_group.trim().slice(0, 100) || null : null;
+  const brand = typeof body.brand === "string" ? body.brand.trim().slice(0, 80) || null : null;
+  return { name, description: typeof body.description === "string" ? body.description.trim().slice(0, 500) : "", category, unit, price, mrp, image_url: image || null, variant_group, brand, emoji: typeof body.emoji === "string" ? body.emoji.trim().slice(0, 12) || "🛒" : "🛒", stock_quantity: stock, low_stock_threshold: threshold };
 }
 
 async function requireAdmin() {

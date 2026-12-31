@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useCart } from "@/components/cart-provider";
 import { Icon } from "@/components/icon";
+import { NotificationCenter } from "@/components/notification-center";
 import { createClient } from "@/lib/supabase/browser";
 import { isSupabaseConfigured } from "@/lib/supabase/env";
 
@@ -49,6 +50,7 @@ export function SiteHeader() {
             <Link className={pathname === "/orders" ? "nav-link active" : "nav-link"} href="/orders">My orders</Link>
             <Link className="nav-link" href="/profile">Account</Link>
           </nav>
+          <NotificationCenter />
           <Link href="/cart" className="header-cart"><Icon name="cart" size={18} /><span>Cart</span>{itemCount > 0 && <b>{itemCount}</b>}</Link>
         </div>
       </header>
