@@ -4,10 +4,11 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Icon } from "@/components/icon";
+import { LiveDeliveryMap } from "@/components/live-delivery-map";
 import { createClient } from "@/lib/supabase/browser";
 import { dateTime, errorMessage, inr } from "@/lib/format";
 import { googleMapsSearchUrl } from "@/lib/url";
-import type { Order, OrderEvent, OrderItem, Profile } from "@/lib/types";
+import type { DeliveryLocation, Order, OrderEvent, OrderItem, Profile } from "@/lib/types";
 
 const stages: { status: Order["order_status"]; label: string; detail: string }[] = [
   { status: "pending", label: "Order placed", detail: "We’ve got your basket." },
@@ -22,6 +23,8 @@ export function OrderTracker({ initialOrder, initialItems, initialEvents, initia
   const [order, setOrder] = useState(initialOrder);
   const [events, setEvents] = useState(initialEvents);
   const [deliveryPerson, setDeliveryPerson] = useState(initialDeliveryPerson);
+  const [deliveryLocation, setDeliveryLocation] = useState<DeliveryLocation | null>(null);
+  const [deliveryCode, setDeliveryCode] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
   const [noticeTone, setNoticeTone] = useState<"info" | "error" | "success">("info");
@@ -34,23 +37,33 @@ export function OrderTracker({ initialOrder, initialItems, initialEvents, initia
     let active = true;
     const refresh = async () => {
       try {
-        const [orderResult, eventsResult, assignmentResult] = await Promise.all([
+        const [orderResult, eventsResult, assignmentResult, locationResult] = await Promise.all([
           supabase.from("orders").select("*").eq("id", initialOrder.id).maybeSingle(),
           supabase.from("order_status_events").select("*").eq("order_id", initialOrder.id).order("created_at"),
           supabase.from("delivery_assignments").select("delivery_user_id").eq("order_id", initialOrder.id).maybeSingle(),
+          supabase.from("delivery_locations").select("*").eq("order_id", initialOrder.id).maybeSingle(),
         ]);
         if (orderResult.error) throw orderResult.error;
         if (eventsResult.error) throw eventsResult.error;
         if (assignmentResult.error) throw assignmentResult.error;
+        if (locationResult.error) throw locationResult.error;
         if (!active) return;
-        if (orderResult.data) setOrder(orderResult.data as Order);
+        const latestOrder = orderResult.data as Order | null;
+        if (latestOrder) setOrder(latestOrder);
         if (eventsResult.data) setEvents(eventsResult.data as OrderEvent[]);
+        setDeliveryLocation((locationResult.data as DeliveryLocation | null) ?? null);
+        if (latestOrder?.order_status === "out_for_delivery") {
+          const { data: code, error: codeError } = await supabase.rpc("quickkart_customer_delivery_code", { p_order_id: initialOrder.id });
+          if (codeError) throw codeError;
+          if (active) setDeliveryCode(typeof code === "string" ? code : null);
+        } else {
+          setDeliveryCode(null);
+        }
         if (assignmentResult.data?.delivery_user_id) {
           const { data, error } = await supabase.from("profiles").select("id,full_name,phone,role").eq("id", assignmentResult.data.delivery_user_id).maybeSingle();
           if (error) throw error;
           if (active) setDeliveryPerson((data as Profile | null) ?? null);
         }
-        if (active) router.refresh();
       } catch (error) {
         if (active) { setNotice(errorMessage(error, "Live order updates are temporarily unavailable.")); setNoticeTone("error"); }
       }
@@ -58,7 +71,9 @@ export function OrderTracker({ initialOrder, initialItems, initialEvents, initia
     const channel = supabase.channel(`quickkart-order-${initialOrder.id}`)
       .on("postgres_changes", { event: "*", schema: "public", table: "orders", filter: `id=eq.${initialOrder.id}` }, () => { void refresh(); })
       .on("postgres_changes", { event: "INSERT", schema: "public", table: "order_status_events", filter: `order_id=eq.${initialOrder.id}` }, () => { void refresh(); })
+      .on("postgres_changes", { event: "*", schema: "public", table: "delivery_locations", filter: `order_id=eq.${initialOrder.id}` }, () => { void refresh(); })
       .subscribe();
+    void refresh();
     return () => { active = false; void supabase.removeChannel(channel); };
   }, [initialOrder.id, router]);
 
@@ -88,6 +103,8 @@ export function OrderTracker({ initialOrder, initialItems, initialEvents, initia
       <div className="order-detail-grid"><div><section className="surface-card" style={{ marginBottom: 13 }}><h2 style={{ fontSize: 14, margin: "0 0 17px" }}>Your delivery</h2>{order.order_status !== "cancelled" && <div className="estimate-card"><small>{order.order_status === "delivered" ? "DELIVERY COMPLETE" : "ESTIMATED ARRIVAL"}</small><strong>{order.order_status === "delivered" ? "Delivered" : `${order.estimated_delivery_min}–${order.estimated_delivery_max} minutes`}</strong><span>{order.order_status === "delivered" ? "Thank you for shopping with QuickKart." : `Expected by around ${etaText}. This estimate is saved with your order.`}</span></div>}
           {order.order_status === "cancelled" ? <div><strong style={{ fontSize: 11 }}>Order placed</strong><p className="legal-note">{dateTime(order.created_at)}</p><div className="status-badge cancelled">Cancelled</div></div> : <ol className="timeline">{stages.map((stage, index) => { const event = eventByStatus.get(stage.status); const isDone = index <= currentIndex; const isCurrent = index === currentIndex; const timestamp = event?.created_at ?? (index === 0 ? order.created_at : null); return <li key={stage.status} className={`${isDone ? "done" : ""} ${isCurrent ? "current" : ""}`}><span className="timeline-dot">{isDone ? "✓" : index + 1}</span><div className="timeline-copy"><strong>{stage.label}</strong><small>{timestamp ? dateTime(timestamp) : stage.detail}</small></div></li>; })}</ol>}
           {deliveryPerson && order.order_status === "out_for_delivery" && <div className="notice info" style={{ margin: "12px 0 0" }}>Delivery partner: <strong>{deliveryPerson.full_name}</strong>{deliveryPerson.phone ? ` · ${deliveryPerson.phone}` : ""}</div>}
+          {order.order_status === "out_for_delivery" && <LiveDeliveryMap destination={{ latitude: order.latitude, longitude: order.longitude }} courier={deliveryLocation} updatedAt={deliveryLocation?.updated_at} />}
+          {order.order_status === "out_for_delivery" && deliveryCode && <div className="handoff-card"><div><strong>Delivery verification code</strong><small>Share this code with your courier at the door to complete the handoff.</small></div><span className="handoff-code" aria-label={`Delivery code ${deliveryCode}`}>{deliveryCode}</span></div>}
           {canCancel && <button className="button button-outline" onClick={() => void cancel()} disabled={busy}>{busy ? "Updating order…" : "Cancel order"}</button>}
         </section>
           <section className="surface-card"><h2 style={{ fontSize: 14, margin: "0 0 16px" }}>In your basket</h2><div className="order-item-list">{initialItems.map((item) => <div className="order-detail-item" key={item.id}><span>{item.quantity} × {item.product_name} <small>({item.unit})</small></span><strong>{inr(item.line_total)}</strong></div>)}</div><div className="summary-row" style={{ borderTop: "1px solid var(--line)", paddingTop: 12, marginTop: 14 }}><span>Items subtotal</span><strong>{inr(order.subtotal)}</strong></div><div className="summary-row"><span>Delivery fee</span><strong>{order.delivery_fee ? inr(order.delivery_fee) : "FREE"}</strong></div><div className="summary-row summary-total"><span>Total paid / due</span><strong>{inr(order.total_amount)}</strong></div></section>

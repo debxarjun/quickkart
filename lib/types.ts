@@ -85,6 +85,14 @@ export type OrderEvent = {
   created_at: string;
 };
 
+export type DeliveryLocation = {
+  order_id: string;
+  delivery_user_id: string;
+  latitude: number;
+  longitude: number;
+  updated_at: string;
+};
+
 export type Profile = { id: string; full_name: string; phone: string | null; role: "customer" | "admin" | "delivery" };
 
 export type CartMap = Record<string, number>;

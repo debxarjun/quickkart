@@ -16,14 +16,16 @@ The supplied workspace had no application source, package manifest, or Supabase 
 - Expiry for unpaid UPI reservations: the database releases stock during new checkouts and signed webhook reconciliation, with a protected 15-minute Vercel Schedule for background cleanup.
 - Persistent order confirmation, status timeline, order history, cancellation before dispatch, and Supabase Realtime updates.
 - Admin dashboard, order status management, product/inventory management, low-stock reporting, and staff assignment.
-- Delivery dashboard restricted to assigned orders. The database limits delivery accounts to two slots.
+- Delivery dashboard restricted to assigned orders. Couriers can explicitly share live GPS while an active delivery is in progress; customers see the courier and destination on the order map.
+- Six-digit customer handoff codes. The courier must verify the code before completing an order; codes are stored in a table with no direct browser read access and failed attempts are capped.
+- The database limits delivery accounts to two slots.
 - A complete first migration and seed products/settings.
 
 ## Setup
 
 1. Install Node.js 20.9 or newer.
 2. Create a Supabase project and copy `.env.example` to `.env.local`. Fill the Supabase URL and anon key. Keep the service-role and Razorpay secrets server-only.
-3. In Supabase SQL Editor, run `supabase/migrations/001_quickkart.sql`, then `supabase/seed.sql`.
+3. In Supabase SQL Editor, run the migrations in order: `supabase/migrations/001_quickkart.sql`, `002_legacy_schema_alignment.sql`, and `003_live_delivery_tracking.sql`. Then run `supabase/seed.sql`.
 4. Install and start the app:
 
    ```bash
@@ -53,7 +55,7 @@ The supplied workspace had no application source, package manifest, or Supabase 
 
 ## Delivery estimates and live tracking
 
-The estimated min/max delivery window is configurable in `store_settings` and is snapshotted on each order. Order status changes update the confirmation timeline in real time. This app does not claim courier GPS tracking; that needs an explicit location collection flow and device permission model.
+The estimated min/max delivery window is configurable in `store_settings` and is snapshotted on each order. Order status and courier location changes update the tracking screen through Supabase Realtime. A courier starts location sharing from the assigned delivery card and can stop it at any time; the browser must allow location access. GPS availability and precision depend on the device and network, so the written delivery address remains available as a fallback.
 
 ## Deployment checklist
 

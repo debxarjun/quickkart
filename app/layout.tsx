@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "./auth.css";
 import "./mobile-nav.css";
+import "./delivery-live.css";
+import "./delivery-live-map.css";
 import { CartProvider } from "@/components/cart-provider";
 import { SiteFooter, SiteHeader } from "@/components/site-header";
 
