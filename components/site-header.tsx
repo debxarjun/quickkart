@@ -40,17 +40,25 @@ export function SiteHeader() {
   const pathname = usePathname();
   if (pathname === "/login" || pathname.startsWith("/auth/")) return null;
   return (
-    <header className="site-header">
-      <div className="header-inner">
-        <Link href="/" className="brand" aria-label="QuickKart home"><span className="brand-mark">q<span>.</span></span><span>quickkart</span></Link>
-        <DeliveryLocation pathname={pathname} />
-        <nav className="header-nav" aria-label="Main navigation">
-          <Link className={pathname === "/orders" ? "nav-link active" : "nav-link"} href="/orders">My orders</Link>
-          <Link className="nav-link" href="/profile">Account</Link>
-        </nav>
-        <Link href="/cart" className="header-cart"><Icon name="cart" size={18} /><span>Cart</span>{itemCount > 0 && <b>{itemCount}</b>}</Link>
-      </div>
-    </header>
+    <>
+      <header className="site-header">
+        <div className="header-inner">
+          <Link href="/" className="brand" aria-label="QuickKart home"><span className="brand-mark">q<span>.</span></span><span>quickkart</span></Link>
+          <DeliveryLocation pathname={pathname} />
+          <nav className="header-nav" aria-label="Main navigation">
+            <Link className={pathname === "/orders" ? "nav-link active" : "nav-link"} href="/orders">My orders</Link>
+            <Link className="nav-link" href="/profile">Account</Link>
+          </nav>
+          <Link href="/cart" className="header-cart"><Icon name="cart" size={18} /><span>Cart</span>{itemCount > 0 && <b>{itemCount}</b>}</Link>
+        </div>
+      </header>
+      <nav className="mobile-bottom-nav" aria-label="Quick navigation">
+        <Link href="/" className={pathname === "/" ? "mobile-nav-link active" : "mobile-nav-link"} aria-current={pathname === "/" ? "page" : undefined}><Icon name="home" size={19} /><span>Home</span></Link>
+        <Link href="/orders" className={pathname.startsWith("/orders") ? "mobile-nav-link active" : "mobile-nav-link"} aria-current={pathname.startsWith("/orders") ? "page" : undefined}><Icon name="orders" size={19} /><span>Orders</span></Link>
+        <Link href="/cart" className={pathname.startsWith("/cart") ? "mobile-nav-link active" : "mobile-nav-link"} aria-current={pathname.startsWith("/cart") ? "page" : undefined}><Icon name="cart" size={19} /><span>Cart</span>{itemCount > 0 && <b>{itemCount}</b>}</Link>
+        <Link href="/profile" className={pathname.startsWith("/profile") || pathname.startsWith("/addresses") ? "mobile-nav-link active" : "mobile-nav-link"} aria-current={pathname.startsWith("/profile") || pathname.startsWith("/addresses") ? "page" : undefined}><Icon name="user" size={19} /><span>Account</span></Link>
+      </nav>
+    </>
   );
 }
 
